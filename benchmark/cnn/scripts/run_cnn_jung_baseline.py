@@ -446,9 +446,7 @@ def build_cnn_model(input_length: int, num_fgs: int, architecture: str) -> Model
         "raw_hierarchical_k11_d12",
     }:
         if input_length != 10_000:
-            raise ValueError(
-                f"{architecture} is defined for the 10,000-point raw NMR input"
-            )
+            raise ValueError(f"{architecture} is defined for the 10,000-point raw NMR input")
         filter_sequence = (31, 62, 96, 128)
     else:
         raise ValueError(f"Unsupported CNN architecture: {architecture}")
@@ -1080,12 +1078,8 @@ def main(
             )
             epochs_trained = len(history.history.get("loss", []))
             val_loss_history = history.history.get("val_loss", [])
-            best_epoch = (
-                int(np.argmin(val_loss_history)) + 1 if val_loss_history else None
-            )
-            best_val_loss = (
-                float(np.min(val_loss_history)) if val_loss_history else None
-            )
+            best_epoch = int(np.argmin(val_loss_history)) + 1 if val_loss_history else None
+            best_val_loss = float(np.min(val_loss_history)) if val_loss_history else None
 
             append_keras_history_logs(
                 column_training_logs,
@@ -1213,9 +1207,7 @@ def main(
                         **metrics_fields(preprocessing, "cnn"),
                         "training_config": {
                             "max_epochs": int(epochs),
-                            "early_stopping_patience": int(
-                                early_stopping_patience
-                            ),
+                            "early_stopping_patience": int(early_stopping_patience),
                         },
                     },
                     indent=2,
