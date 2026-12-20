@@ -339,6 +339,7 @@ def train_model(
     model.summary()
 
     optimizer = Adam(learning_rate=2.5e-4)
+    compile_options = {"jit_compile": False} if os.environ.get("CNN_DISABLE_XLA") == "1" else {}
 
     if weighted == 1:
 
@@ -373,10 +374,11 @@ def train_model(
         model.compile(
             optimizer=optimizer,
             loss=get_weighted_loss(calculate_class_weights(y_train)),
+            **compile_options,
         )
 
     else:
-        model.compile(optimizer=optimizer, loss="binary_crossentropy")
+        model.compile(optimizer=optimizer, loss="binary_crossentropy", **compile_options)
 
     print("Start training")
 
@@ -1208,6 +1210,7 @@ def main(
                         "training_config": {
                             "max_epochs": int(epochs),
                             "early_stopping_patience": int(early_stopping_patience),
+                            "xla_disabled": os.environ.get("CNN_DISABLE_XLA") == "1",
                         },
                     },
                     indent=2,
