@@ -87,29 +87,51 @@ def evaluate_model(tf, x, y, run, modality, architecture, seed, output, smoke=Fa
     def predict(batch):
         return model(batch, training=False)
 
-    results = []
-    baseline = None
-    baseline_predictions = None
-    shifts = (0, -1, 1) if smoke else REFERENCE_SHIFTS
-    for reference_shift in shifts:
-        shift = round(reference_shift * (width - 1) / 599)
-        started = time.perf_counter()
+    def predict_shift(shift, original_predict):
+        if original_predict:
+            # Match the training script's Keras prediction path and default batch size.
+            # This changes inference numerics only; weights and decision threshold are fixed.
+            shifted = shift_spectra(x, shift).astype(np.float32, copy=False)
+            return (model.predict(shifted[..., None], batch_size=32, verbose=0) > 0.5).astype(np.uint8)
         predictions = np.empty(y.shape, dtype=np.uint8)
         for start in range(0, len(x), 128):
             stop = min(start + 128, len(x))
             batch = shift_spectra(x[start:stop], shift).astype(np.float32, copy=False)
             predictions[start:stop] = predict(batch[..., None]).numpy() > 0.5
+        return predictions
+
+    def reference_check(predictions, values):
+        agreement = float(np.mean(predictions == reference_predictions))
+        differences = {} if smoke else {
+            metric: values[f"{metric}_f1"] - metrics[f"test_f1_{metric}"]
+            for metric in ("micro", "macro")
+        }
+        matches = agreement >= 0.999 and all(abs(v) <= 0.001 for v in differences.values())
+        return matches, agreement, differences
+
+    results = []
+    baseline = None
+    baseline_predictions = None
+    original_predict = False
+    shifts = (0, -1, 1) if smoke else REFERENCE_SHIFTS
+    for reference_shift in shifts:
+        shift = round(reference_shift * (width - 1) / 599)
+        started = time.perf_counter()
+        predictions = predict_shift(shift, original_predict)
         values = score(y, predictions)
         if reference_shift == 0:
+            matches, reference_agreement, differences = reference_check(predictions, values)
+            if not matches:
+                print(f"Zero-shift fast inference differs from training reference: agreement={reference_agreement:.8f}, F1 differences={differences}. Retrying original prediction path.", flush=True)
+                original_predict = True
+                model.compile(optimizer=tf.keras.optimizers.Adam(learning_rate=2.5e-4), loss="binary_crossentropy")
+                predictions = predict_shift(shift, original_predict)
+                values = score(y, predictions)
+                matches, reference_agreement, differences = reference_check(predictions, values)
+            if not matches:
+                raise RuntimeError(f"Zero-shift original prediction does not reproduce {run}: agreement={reference_agreement:.8f}, F1 differences={differences}")
             baseline = values.copy()
             baseline_predictions = predictions.copy()
-            reference_agreement = float(np.mean(predictions == reference_predictions))
-            if reference_agreement < 0.999:
-                raise RuntimeError(f"Zero-shift predictions disagree with saved predictions: {reference_agreement:.6f}")
-            if not smoke:
-                for metric in ("micro", "macro"):
-                    if abs(values[f"{metric}_f1"] - metrics[f"test_f1_{metric}"]) > 0.001:
-                        raise RuntimeError(f"Zero-shift {metric} F1 does not reproduce {run}")
         values.update({
             "reference_shift_600": reference_shift,
             "shift_bins": shift,
@@ -127,6 +149,7 @@ def evaluate_model(tf, x, y, run, modality, architecture, seed, output, smoke=Fa
         "input_width": width, "checkpoint": str(run), "n_test": len(y),
         "test_support": y.sum(axis=0).tolist(), "shifts": results,
         "zero_shift_reference_agreement": reference_agreement,
+        "inference_method": "keras_predict_batch32" if original_predict else "tf_function_batch128",
     }
     output.parent.mkdir(parents=True, exist_ok=True)
     temp = output.with_suffix(".tmp")
