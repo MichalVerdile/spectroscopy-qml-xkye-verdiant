@@ -130,6 +130,21 @@ echo "CNN NMR preprocessing control: config=${config_name} modality=${modality} 
 echo "Preprocessing: ${preprocessing}; input_dim=${input_dim}; architecture=${architecture}"
 nvidia-smi --query-gpu=name,uuid --format=csv,noheader
 
+# Slurm can assign an H100 whose memory is already occupied. Check the actual
+# CUDA-visible device before allocating the 10,000-point training dataset.
+if [[ -n "${CNN_MIN_GPU_FREE_GIB:-}" ]]; then
+    gpu_free_bytes=$("$python" -c 'import torch; print(torch.cuda.mem_get_info()[0])')
+    required_bytes=$((CNN_MIN_GPU_FREE_GIB * 1024 * 1024 * 1024))
+    if (( gpu_free_bytes < required_bytes )); then
+        echo "Assigned GPU has only $((gpu_free_bytes / 1024 / 1024)) MiB free; need ${CNN_MIN_GPU_FREE_GIB} GiB. Requeueing before loading data."
+        # Keep the unsuitable slot occupied briefly, allowing another pending
+        # task to acquire a different GPU rather than immediately reclaiming it.
+        sleep 90
+        scontrol requeue "$SLURM_JOB_ID"
+        exit 0
+    fi
+fi
+
 "$python" benchmark/cnn/scripts/run_cnn_jung_baseline.py \
     --analytical_data "$data_dir" \
     --base_out_path "$output_dir" \
