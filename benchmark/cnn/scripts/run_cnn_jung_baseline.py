@@ -320,6 +320,9 @@ def train_model(
     aug,
     num,
     weighted,
+    epochs,
+    early_stopping_patience,
+    architecture,
 ):
     """Trains final model with the best hyper-parameters."""
 
@@ -330,44 +333,13 @@ def train_model(
     if X_val is not None:
         X_val = X_val.reshape(X_val.shape[0], input_length, 1)
 
-    # Shape of input data.
-    input_shape = X_train.shape[1:]
-    input_tensor = Input(shape=input_shape)
+    model = build_cnn_model(input_length, num_fgs, architecture)
 
-    # 1st CNN layer.
-    x = Conv1D(filters=31, kernel_size=11, strides=1, padding="same")(input_tensor)
-    x = BatchNormalization()(x)
-    x = Activation("relu")(x)
-    x = MaxPooling1D(pool_size=2, strides=2)(x)
-
-    # 2nd CNN layer.
-    x = Conv1D(filters=62, kernel_size=11, strides=1, padding="same")(x)
-    x = BatchNormalization()(x)
-    x = Activation("relu")(x)
-    x = MaxPooling1D(pool_size=2, strides=2)(x)
-
-    # Flatten layer.
-    x = Flatten()(x)
-
-    # 1st dense layer.
-    x = Dense(4927, activation="relu")(x)
-    x = Dropout(0.48599073736368)(x)
-
-    # 2nd dense layer.
-    x = Dense(2785, activation="relu")(x)
-    x = Dropout(0.48599073736368)(x)
-
-    # 3rd dense layer.
-    x = Dense(1574, activation="relu")(x)
-    x = Dropout(0.48599073736368)(x)
-
-    output_tensor = Dense(num_fgs, activation="sigmoid")(x)
-
-    print("Model Construction")
-    model = Model(inputs=input_tensor, outputs=output_tensor)
+    print(f"Model Construction: architecture={architecture}")
     model.summary()
 
     optimizer = Adam(learning_rate=2.5e-4)
+    compile_options = {"jit_compile": False} if os.environ.get("CNN_DISABLE_XLA") == "1" else {}
 
     if weighted == 1:
 
@@ -402,10 +374,11 @@ def train_model(
         model.compile(
             optimizer=optimizer,
             loss=get_weighted_loss(calculate_class_weights(y_train)),
+            **compile_options,
         )
 
     else:
-        model.compile(optimizer=optimizer, loss="binary_crossentropy")
+        model.compile(optimizer=optimizer, loss="binary_crossentropy", **compile_options)
 
     print("Start training")
 
@@ -424,7 +397,7 @@ def train_model(
 
     early_stopping = EarlyStopping(
         monitor=monitor_metric,
-        patience=20,
+        patience=early_stopping_patience,
         mode="min",
         restore_best_weights=True,
         verbose=1,
@@ -433,7 +406,7 @@ def train_model(
     fit_kwargs = {
         "x": X_train,
         "y": y_train,
-        "epochs": 200,
+        "epochs": epochs,
         "batch_size": 1024,
         "verbose": 1,
         "callbacks": [
@@ -461,6 +434,61 @@ def train_model(
     predict_seconds = time.perf_counter() - predict_start
 
     return (prediction > 0.5).astype(int), model, history, fit_seconds, predict_seconds
+
+
+def build_cnn_model(input_length: int, num_fgs: int, architecture: str) -> Model:
+    """Build the original CNN or a parameter-controlled raw-NMR variant."""
+    input_tensor = Input(shape=(input_length, 1))
+
+    if architecture == "original":
+        filter_sequence = (31, 62)
+    elif architecture in {
+        "raw_hierarchical_k11",
+        "raw_hierarchical_k11_d8",
+        "raw_hierarchical_k11_d12",
+    }:
+        if input_length != 10_000:
+            raise ValueError(f"{architecture} is defined for the 10,000-point raw NMR input")
+        filter_sequence = (31, 62, 96, 128)
+    else:
+        raise ValueError(f"Unsupported CNN architecture: {architecture}")
+
+    convolutions_per_stage = {
+        "original": 1,
+        "raw_hierarchical_k11": 1,
+        "raw_hierarchical_k11_d8": 2,
+        "raw_hierarchical_k11_d12": 3,
+    }[architecture]
+
+    x = input_tensor
+    for filters in filter_sequence:
+        # Depth is varied without changing the number or location of pooling
+        # operations. Every spectral convolution uses the original kernel 11.
+        for _ in range(convolutions_per_stage):
+            x = Conv1D(filters=filters, kernel_size=11, strides=1, padding="same")(x)
+            x = BatchNormalization()(x)
+            x = Activation("relu")(x)
+        x = MaxPooling1D(pool_size=2, strides=2)(x)
+
+    if architecture.startswith("raw_hierarchical_k11"):
+        # A pointwise projection changes only the channel dimension. It does not
+        # introduce a second spectral kernel width. 625 positions x 15 channels
+        # yield 9,375 flatten features, close to the original 600-point CNN's
+        # 9,300, so the dense head remains parameter-comparable.
+        x = Conv1D(filters=15, kernel_size=1, strides=1, padding="same")(x)
+        x = BatchNormalization()(x)
+        x = Activation("relu")(x)
+
+    x = Flatten()(x)
+    x = Dense(4927, activation="relu")(x)
+    x = Dropout(0.48599073736368)(x)
+    x = Dense(2785, activation="relu")(x)
+    x = Dropout(0.48599073736368)(x)
+    x = Dense(1574, activation="relu")(x)
+    x = Dropout(0.48599073736368)(x)
+    output_tensor = Dense(num_fgs, activation="sigmoid")(x)
+
+    return Model(inputs=input_tensor, outputs=output_tensor)
 
 
 def load_data_for_column(
@@ -575,6 +603,23 @@ def load_data_for_column(
     help="Shared preprocessing spec or ablation config name (legacy = linear interpolation only)",
 )
 @click.option("--n_folds", type=int, default=5, help="Number of folds for cross-validation")
+@click.option("--epochs", type=int, default=200, show_default=True)
+@click.option("--early-stopping-patience", type=int, default=20, show_default=True)
+@click.option(
+    "--architecture",
+    type=click.Choice(
+        [
+            "original",
+            "raw_hierarchical_k11",
+            "raw_hierarchical_k11_d8",
+            "raw_hierarchical_k11_d12",
+        ],
+        case_sensitive=True,
+    ),
+    default="original",
+    show_default=True,
+    help="CNN feature extractor; raw_hierarchical_k11 variants use 10k raw NMR.",
+)
 @click.option(
     "--use_kfold/--no_kfold",
     default=True,
@@ -591,8 +636,15 @@ def main(
     overwrite_cache: bool,
     preprocessing: str,
     n_folds: int,
+    epochs: int,
+    early_stopping_patience: int,
+    architecture: str,
     use_kfold: bool,
 ):
+    if epochs <= 0:
+        raise ValueError("--epochs must be greater than 0")
+    if early_stopping_patience <= 0:
+        raise ValueError("--early-stopping-patience must be greater than 0")
     preprocessing = canonical_spec(preprocessing)
     np.random.seed(seed)
     tf.random.set_seed(seed)
@@ -746,6 +798,9 @@ def main(
                     "e",
                     0,
                     0,
+                    epochs,
+                    early_stopping_patience,
+                    architecture,
                 )
 
                 fold_f1_micro = f1_score(
@@ -870,7 +925,6 @@ def main(
                 average="macro",
                 zero_division=0,
             )
-
             print(f"\n{'=' * 60}")
             print(f"FINAL TEST RESULTS for {col_name}:")
             print(f"Test F1 Micro Score: {test_f1_micro:.4f}")
@@ -989,6 +1043,9 @@ def main(
                 "e",
                 0,
                 0,
+                epochs,
+                early_stopping_patience,
+                architecture,
             )
 
             val_predict_start = time.perf_counter()
@@ -1021,6 +1078,10 @@ def main(
                 average="macro",
                 zero_division=0,
             )
+            epochs_trained = len(history.history.get("loss", []))
+            val_loss_history = history.history.get("val_loss", [])
+            best_epoch = int(np.argmin(val_loss_history)) + 1 if val_loss_history else None
+            best_val_loss = float(np.min(val_loss_history)) if val_loss_history else None
 
             append_keras_history_logs(
                 column_training_logs,
@@ -1108,6 +1169,14 @@ def main(
                 "test_size": len(X_test),
                 "seed": seed,
                 "model_type": "cnn",
+                "architecture": architecture,
+                "fit_seconds": fit_seconds,
+                "fit_minutes": fit_seconds / 60.0,
+                "validation_predict_seconds": val_predict_seconds,
+                "test_predict_seconds": predict_seconds,
+                "epochs_trained": epochs_trained,
+                "best_epoch": best_epoch,
+                "best_val_loss": best_val_loss,
                 "column": col_name,
                 "actual_column": actual_col,
                 "input_length": input_dim,
@@ -1122,14 +1191,27 @@ def main(
                 json.dumps(
                     {
                         "model": "cnn",
+                        "architecture": architecture,
                         "modality": output_dir,
                         "seed": seed,
                         "test_f1_micro": float(test_f1_micro),
                         "test_f1_macro": float(test_f1_macro),
+                        "fit_seconds": float(fit_seconds),
+                        "fit_minutes": float(fit_seconds / 60.0),
+                        "validation_predict_seconds": float(val_predict_seconds),
+                        "test_predict_seconds": float(predict_seconds),
+                        "epochs_trained": epochs_trained,
+                        "best_epoch": best_epoch,
+                        "best_val_loss": best_val_loss,
                         "split_path": str(split_path) if split_path is not None else None,
                         "input_dim": input_dim,
                         "input_digest": array_digest(X_data),
                         **metrics_fields(preprocessing, "cnn"),
+                        "training_config": {
+                            "max_epochs": int(epochs),
+                            "early_stopping_patience": int(early_stopping_patience),
+                            "xla_disabled": os.environ.get("CNN_DISABLE_XLA") == "1",
+                        },
                     },
                     indent=2,
                 )
