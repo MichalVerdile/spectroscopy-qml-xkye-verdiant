@@ -1,249 +1,368 @@
 # Spectroscopy-QML Thesis
 
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/release/python-3120/)
-[![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
-[![Type checked: mypy](https://img.shields.io/badge/type%20checked-mypy-blue.svg)](https://github.com/python/mypy)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-> **Research Question:** Can we leverage the quantum-mechanical origins of spectroscopic data to design better ML models?
+> Research: leverage quantum-mechanical origins of spectroscopic data to design better ML models.
 
-This repository contains the research code and experiments for exploring domain-specific machine learning architectures for spectroscopic data analysis.
+This repository contains code and experiments for functional-group classification from multi-modal spectroscopic data (H-NMR, C-NMR, IR, MS/MS).
 
-## Project Overview
+**Quick links:** [benchmark scripts](benchmark/), [configs](configs/), [data layout](data/), [src package](src/)
 
-We investigate machine learning approaches for multi-modal spectroscopic data including:
-- **H-NMR** (Hydrogen Nuclear Magnetic Resonance)
-- **C-NMR** (Carbon-13 Nuclear Magnetic Resonance)  
-- **IR** (Infrared Spectroscopy)
-- **MS/MS** (Tandem Mass Spectrometry - positive/negative modes)
+**Reproducible environment (first)**
 
-**Task:** Functional group classification (37 classes) from spectroscopic signatures
+- **Python:** 3.12 recommended.
+- Preferred: create an isolated virtual environment and install pinned dependencies from `requirements.txt`.
 
-**Data Format:** Parquet files containing spectra + SMILES molecular representations
+Windows PowerShell (recommended for Windows users):
 
-## Repository Structure
+```powershell
+# create venv with Python 3.12
+python -m venv .venv
+.venv\Scripts\Activate.ps1
 
-```
-spectroscopy-qml-thesis/
-├── src/spectroscopy_qml/      # Main Python package (placeholder modules)
-│   ├── __init__.py
-│   ├── data/                  # Data loading and preprocessing
-│   ├── models/                # Model architectures
-│   ├── training/              # Training loops and utilities
-│   ├── evaluation/            # Metrics and evaluation
-│   └── utils/                 # Shared utilities (logging, config, etc.)
-├── jupyter/                   # Jupyter notebooks for exploration
-├── benchmark/                 # Baseline implementations
-│   ├── run_xgb_baseline.py    # XGBoost baseline (placeholder)
-│   └── run_cnn_jung_baseline.py  # CNN baseline (placeholder)
-├── tests/                     # Unit and integration tests
-├── configs/                   # YAML configuration files for experiments
-├── data/                      # Data directory (not tracked by git)
-│   ├── raw/                   # Original Parquet files
-│   ├── processed/             # Preprocessed data
-│   └── README.md              # Data documentation
-├── results/                   # Experiment outputs (not tracked by git)
-├── .github/                   # GitHub Actions CI and templates
-├── pyproject.toml             # Project metadata and tool configs
-├── requirements.txt           # Pinned dependencies
-├── .pre-commit-config.yaml    # Pre-commit hooks configuration
-└── README.md                  # This file
+# install pinned dependencies
+pip install -r requirements.txt
+
+# (optional) install dev extras if present
+pip install -e .[dev]
 ```
 
-## Quick Start
+macOS / Linux (bash):
 
-### Prerequisites
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .[dev]
+```
 
-- **Python 3.12** (required)
-- **uv** (recommended) or pip for dependency management
-- Git for version control
+Notes:
+- If you use `uv` as an alternative, replace the `pip` steps with `uv pip install -r requirements.txt` as needed.
+- Some experiments may require GPU drivers and CUDA for PyTorch; see `requirements.txt` for the PyTorch spec and install the matching CUDA build if you plan to run on GPU.
 
-### Installation
+**Reproducibility: run main experiments**
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/spectroscopy-qml-thesis.git
-   cd spectroscopy-qml-thesis
+This project provides baseline experiment scripts for XGBoost and CNN benchmarks. Two convenient entry points:
+
+- XGBoost baseline (Python):
+
+```powershell
+# PowerShell / bash
+python benchmark/xgb/scripts/run_xgb_baseline.py --config configs/xgb_baseline.yaml
+```
+
+or via the included shell helper: [benchmark/xgb/run_xgboost.sh](benchmark/xgb/run_xgboost.sh#L1)
+
+- CNN baseline (Python):
+
+```powershell
+python benchmark/cnn/scripts/run_cnn_jung_baseline.py --config configs/cnn_baseline.yaml
+```
+
+or via the helper: [benchmark/cnn/run_cnn.sh](benchmark/cnn/run_cnn.sh#L1)
+
+Recommended reproducible workflow:
+
+1. Prepare data under `data/` as described below.
+2. Edit or confirm experiment settings in the YAML config (examples in `configs/`).
+3. Run the script above and capture `results/` output (each script writes outputs under `benchmark/.../results/` or a configured `results/` path).
+
+If you need to run cross-validation or k-fold experiments, check the `configs/` files and the `scripts/` subfolders under `benchmark/` for the available flags.
+
+**Reproduce MPS and TTN experiments (per modality)**
+
+The codebase contains dedicated entry scripts for the MPS and TTN experiments for each modality. Run the scripts below from the repository root. Each `run.py` or `train.py` exposes `--help` for available options; common useful flags are `--device` (auto|cpu|cuda|mps), `--data-dir`, and `--output-dir`.
+
+- C‑NMR
+
+   - MPS (run / train):
+
+   ```powershell
+   python src/spectroscopy_qml/mps_classifier/cnmr/run.py --train
+   python src/spectroscopy_qml/mps_classifier/cnmr/run.py --evaluate
+   python src/spectroscopy_qml/mps_classifier/cnmr/run.py --check
    ```
 
-2. **Install uv** (if not already installed)
-   ```bash
-   # macOS/Linux
-   curl -LsSf https://astral.sh/uv/install.sh | sh
-   
-   # Windows (PowerShell)
-   powershell -c "irm https://astral.sh/uv/install.ps1 | iex"
+   - TTN (experiment 10.2):
+
+   ```powershell
+   python src/spectroscopy_qml/tree_tensor_network/cnmr/train.py --data-dir data/raw --output-dir benchmark/cnmr_ttn_results --device auto --epochs 100
+   python src/spectroscopy_qml/tree_tensor_network/cnmr/train.py --help
    ```
 
-3. **Create a virtual environment and install dependencies**
-   ```bash
-   # Create venv with Python 3.12
-   uv venv --python 3.12
-   
-   # Activate the environment
-   # Windows (PowerShell):
-   .venv\Scripts\Activate.ps1
-   # Windows (CMD):
-   .venv\Scripts\activate.bat
-   # macOS/Linux:
-   source .venv/bin/activate
-   
-   # Install all dependencies (including dev tools)
-   uv pip install -r requirements.txt
-   uv pip install -e ".[dev]"
+- H‑NMR
+
+   - MPS:
+
+   ```powershell
+   python src/spectroscopy_qml/mps_classifier/hnmr/run.py --train
+   python src/spectroscopy_qml/mps_classifier/hnmr/run.py --evaluate
+   python src/spectroscopy_qml/mps_classifier/hnmr/run.py --check
    ```
 
-4. **Set up pre-commit hooks** (optional but recommended)
-   ```bash
-   pre-commit install
+   - TTN:
+
+   ```powershell
+   python src/spectroscopy_qml/tree_tensor_network/hnmr/train.py --data-dir data/raw --output-dir benchmark/hnmr_ttn_results --device auto --epochs 100
+   python src/spectroscopy_qml/tree_tensor_network/hnmr/train.py --help
    ```
 
-## Development Workflow
+- IR
 
-### Running Quality Checks
+   - MPS (the older `mps_classifier_over` variant now lives under `src/spectroscopy_qml/_old/ir/`):
 
-```bash
-# Lint code (auto-fix when possible)
-ruff check src/ benchmark/ tests/ --fix
+   ```powershell
+   python src/spectroscopy_qml/mps_classifier/ir/run.py --train
+   python src/spectroscopy_qml/mps_classifier/ir/run.py --evaluate
+   ```
 
-# Format code
-ruff format src/ benchmark/ tests/
+   - TTN:
 
-# Type checking
-mypy src/
+   ```powershell
+   python src/spectroscopy_qml/tree_tensor_network/ir/train.py --data-dir data/raw --output-dir benchmark/ir_ttn_results --device auto --epochs 100
+   python src/spectroscopy_qml/tree_tensor_network/ir/train.py --help
+   ```
 
-# Run tests with coverage
-pytest tests/ --cov=src --cov-report=term-missing
+- MS/MS (positive)
 
-# Run all checks at once (as done in CI)
-ruff check src/ benchmark/ tests/ && \
-ruff format --check src/ benchmark/ tests/ && \
-mypy src/ && \
-pytest tests/
+   - MPS:
+
+   ```powershell
+   python src/spectroscopy_qml/mps_classifier/msms_pos/run.py --train
+   python src/spectroscopy_qml/mps_classifier/msms_pos/run.py --evaluate
+   ```
+
+   - TTN:
+
+   ```powershell
+   python src/spectroscopy_qml/tree_tensor_network/msms_pos/train.py --data-dir data/raw --output-dir benchmark/msms_pos_ttn_results --device auto --epochs 100
+   python src/spectroscopy_qml/tree_tensor_network/msms_pos/train.py --help
+   ```
+
+- MS/MS (negative)
+
+   - MPS:
+
+   ```powershell
+   python src/spectroscopy_qml/mps_classifier/msms_neg/run.py --train
+   python src/spectroscopy_qml/mps_classifier/msms_neg/run.py --evaluate
+   ```
+
+   - TTN:
+
+   ```powershell
+   python src/spectroscopy_qml/tree_tensor_network/msms_neg/train.py --data-dir data/raw --output-dir benchmark/msms_neg_ttn_results --device auto --epochs 100
+   python src/spectroscopy_qml/tree_tensor_network/msms_neg/train.py --help
+   ```
+
+Tips:
+
+- Use `--check` (for MPS run scripts) to validate dependencies and quick model sanity checks before launching full training.
+- For reproducible results, fix `--seed` where available and capture the used config file (most training scripts write the args/config to the `--output-dir`).
+- To run on GPU, set `--device cuda` and ensure your PyTorch installation matches your CUDA drivers.
+
+**Repository structure (top-level)**
+
+```
+LICENSE
+pyproject.toml
+requirements.txt
+benchmark/
+   cnn/
+      run_cnn.sh
+      scripts/
+         run_cnn_jung_baseline.py
+      models/
+   xgb/
+      run_xgboost.sh
+      scripts/
+         run_xgb_baseline.py
+      models/
+configs/
+data/
+   raw/
+   processed/
+src/
+   spectroscopy_qml/
+tests/
+README.md
 ```
 
-### Working with Jupyter Notebooks
+**Data layout**
 
-```bash
-# Start Jupyter Lab
-jupyter lab
+Place your data under `data/` (not tracked by git). Example:
 
-# The kernel will use the project's virtual environment
-# Notebooks should be placed in the jupyter/ directory
+```
+data/
+├── raw/                # original parquet files
+└── processed/          # generated preprocessed datasets used for training
 ```
 
-**Note:** Jupyter notebooks are gitignored by default to avoid committing large outputs. Use `jupyter nbconvert --clear-output` if you need to commit notebooks.
-
-## Dependency Management
-
-This project uses **uv** for fast, reliable dependency management with pinned versions in `requirements.txt`.
-
-### Updating Dependencies
-
-```bash
-# Update all dependencies to latest compatible versions
-uv pip compile pyproject.toml -o requirements.txt --upgrade
-
-# Add a new dependency to pyproject.toml first, then:
-uv pip compile pyproject.toml -o requirements.txt
-uv pip install -r requirements.txt
-```
-
-### Alternative: Using pip-tools
-
-If you prefer pip-tools over uv:
-```bash
-pip install pip-tools
-pip-compile pyproject.toml -o requirements.txt
-pip-sync requirements.txt
-```
-
-## Running Experiments
-
-### Baseline Benchmarks
-
-```bash
-# XGBoost baseline (placeholder - not yet implemented)
-python benchmark/run_xgb_baseline.py --config configs/xgb_baseline.yaml
-
-# CNN baseline (placeholder - not yet implemented)
-python benchmark/run_cnn_jung_baseline.py --config configs/cnn_baseline.yaml
-```
-
-### Configuration
-
-All experiments are configured via YAML files in `configs/`. Example structure:
+Config example (`configs/example_config.yaml`):
 
 ```yaml
-# configs/example_config.yaml
 experiment:
-  name: "experiment_name"
-  seed: 42
-  
+   name: example
+   seed: 42
+
 data:
-  path: "data/processed/spectra.parquet"
-  train_split: 0.8
-  
+   path: data/processed/spectra.parquet
+   train_split: 0.8
+
 model:
-  type: "cnn"
-  # ... model-specific params
+   type: cnn
+   batch_size: 64
 ```
 
-## Data Setup
+**Preprocessing and representation ablation**
 
-Place your spectroscopic data in the `data/` directory:
+The models historically used different preprocessing (CNN/XGBoost: linear
+interpolation only; MPS: + Savitzky-Golay 25/4 + SNV; TTN: + SNV). Every
+training entrypoint and `scripts/run_multiseed_benchmark.sh` now take a
+`--preprocessing` spec (`PREPROCESSING=` for the runner). `legacy` (the default)
+keeps the historical per-model behaviour; any other spec is applied identically
+to all four models via `src/spectroscopy_qml/benchmarking/preprocessing.py`:
 
-```bash
-data/
-├── raw/
-│   └── spectra_dataset.parquet  # Original data
-├── processed/
-│   └── (generated files)
-└── README.md  # Document your data sources and preprocessing
+```
+resample=linear|bin_mean|bin_max|fir
+smooth=none|savgol:<window>:<order>|gaussian:<sigma>|moving_average:<window>|lorentz:<gamma>[:<half_width>]
+repr=intensity|sqrt|log1p|derivative
+norm=none|snv|minmax|max|area|l2|quantile|pqn
 ```
 
-**Important:** Data files are gitignored. Document your data pipeline in `data/README.md`.
+`lorentz` convolves with a normalised Lorentzian kernel (HWHM `gamma` in data
+points, truncated at `±half_width`, default 15, mirror padding), identical to the
+TTN `LorentzianFeatureMap` smoothing channel. `quantile` and `pqn` (probabilistic
+quotient normalization) are cross-sample methods taken from the original
+quantile/PQN CNN scripts. In training runs, their reference distribution/profile
+is fitted exclusively on the fixed training split and then applied unchanged to
+training, validation and test data. Their split-independent resampling/smoothing
+output remains reusable in the shared dataset cache. Quantile/PQN runs therefore
+require a fixed split artifact; CNN and XGBoost additionally require `--no_kfold`
+so one unambiguous training reference is used. The benchmark runner already
+supplies these options.
 
-## Testing
+The default ablation runs four shared configurations: a common experimental reference and
+one alternative method per preprocessing factor (one factor at a time), on shared
+splits. It writes separate architecture, preprocessing, representation and
+effect-size tables to `benchmark/preprocessing_ablation/summary/report.md`:
+
+```
+shared_lorentz_snv reference: linear resampling, Lorentzian kernel (gamma 3, half width 15), SNV
+resample_bin_max   alternative downsampling: max-pooling keeps narrow NMR/MS peaks
+smooth_savgol      alternative smoothing/filtering: Savitzky-Golay 25/4 (paper MPS filter)
+norm_area          alternative normalization: area (total intensity) instead of SNV
+```
+
+Input representation is compared through the input dimension (600 vs 1800).
+The configurations use the same canonical specification for every spectrum
+modality and all four architectures. The TTN keeps its Lorentzian feature map
+inside the model, so under the reference its input is Lorentz-smoothed twice.
+`legacy` (historical per-model preprocessing), `shared_mssd` (linear
+interpolation only) and further one-factor variants of the reference
+(`resample_bin_mean`, `resample_fir`, `smooth_none`, `smooth_gaussian`,
+`smooth_moving_average`, `norm_none`, `norm_minmax`, `norm_pqn`, `norm_max`,
+`norm_l2`, `norm_quantile`, `repr_sqrt`, `repr_derivative`, `repr_log1p`) are not
+run by default but can be named in `CONFIGS` (`--list --include-legacy
+--include-extra` shows them).
+
+Each configuration is applied with the same specification and the same input
+dimension to all five spectra (IR, H-NMR, C-NMR, MS/MS+, MS/MS-). The runner takes
+exactly one input dimension per call, and the aggregation refuses results where
+configurations at one input dimension cover different spectra. Note that IR
+already has 1800 points, so at 1800 the `resample_*` configs give IR the same
+input as the reference.
+
+For every non-legacy run, all four models record a SHA-256 digest of their
+actual preprocessed `float32` input array. Aggregation fails if these digests
+differ, so architecture comparisons cannot silently use different inputs.
+Existing result files are reused only when model, seed, split, input dimension,
+and preprocessing spec match the requested run and a valid input digest is
+present. CNN, XGBoost, MPS and TTN cache their preprocessed arrays under
+`data/cache/`; cache keys include the source parquet fingerprint, modality,
+input dimension and preprocessing configuration. A changed input or configuration
+therefore rebuilds the cache automatically. The key also contains a SHA-256 hash
+of the preprocessing implementation, so editing the code invalidates old caches.
+CNN and XGBoost additionally accept
+`--cache_dir` and `--overwrite_cache`.
+
+Precompute the 4 default shared preprocessing configurations before starting any model
+training (five modalities at 600 and 1800 input points):
 
 ```bash
-# Run all tests
+PYTHONPATH=src python scripts/precompute_preprocessing_cache.py --dry-run
+PYTHONPATH=src python scripts/precompute_preprocessing_cache.py
+```
+
+The first command only prints the plan. The second reads the raw parquet data and
+populates `data/cache/preprocessed/`. To prepare a smaller experiment, select the
+dimensions, modalities or configurations explicitly:
+
+```bash
+PYTHONPATH=src python scripts/precompute_preprocessing_cache.py \
+  --input-dims 600 \
+  --modalities ir cnmr \
+  --configs shared_lorentz_snv norm_area smooth_savgol
+```
+
+Non-legacy caches are shared by CNN, XGBoost, MPS and TTN. The precompute runner
+creates separate legacy variants because the historical pipelines differ between
+the model families. Existing compatible caches are reused; pass `--overwrite` to
+rebuild them. Before processing, the runner reports a conservative uncompressed
+storage estimate and refuses to start if it exceeds the available disk space.
+Prefer a smaller selection; `--allow-low-disk` overrides this guard only after
+the expected NPZ compression and available storage have been checked manually.
+
+```bash
+PYTHONPATH=src python -m spectroscopy_qml.benchmarking.preprocessing --list
+DEVICE=mps scripts/run_preprocessing_ablation.sh 600
+DEVICE=mps scripts/run_preprocessing_ablation.sh 1800
+# other configs (still all five spectra): CONFIGS="legacy shared_lorentz_snv norm_pqn" scripts/run_preprocessing_ablation.sh 600
+```
+
+Model-specific 1800-point runners execute seeds 41--45 across C-NMR, H-NMR,
+IR, positive MS/MS and negative MS/MS without starting the other architectures:
+
+```bash
+scripts/run_cnn_all_modalities_1800.sh
+DEVICE=cpu scripts/run_mps_all_modalities_1800.sh
+DEVICE=mps scripts/run_ttn_all_modalities_1800.sh
+```
+
+They default to `PREPROCESSING=shared_mssd` and share split artifacts under
+`benchmark/shared_splits_1800`. Their results share the experiment root
+`benchmark/multiseed_1800/<preprocessing>` so the architectures remain directly
+comparable. `PREPROCESSING`, `SEEDS`, `MODALITIES`,
+`EPOCHS`, `DEVICE`, `DATA_DIR`, `SPLIT_DIR`, and `EXPERIMENT_DIR` can be
+overridden through environment variables where applicable.
+
+**Testing & quality checks**
+
+```bash
+# run tests
 pytest
 
-# Run with coverage report
-pytest --cov=src --cov-report=html
+# lint + format
+ruff check src/ benchmark/ tests/ --fix
+ruff format src/ benchmark/ tests/
 
-# Run only fast tests (skip slow tests marked with @pytest.mark.slow)
-pytest -m "not slow"
-
-# Run specific test file
-pytest tests/test_data_loader.py
+# type checks
+mypy src/
 ```
 
-## Contributing
+**Troubleshooting & tips**
 
-1. Create a new branch for your feature: `git checkout -b feature/my-feature`
-2. Make your changes and ensure all checks pass
-3. Run `pre-commit run --all-files` to ensure code quality
-4. Commit your changes: `git commit -m "Add my feature"`
-5. Push to the branch: `git push origin feature/my-feature`
-6. Open a Pull Request
+- If a script fails due to missing data, ensure the `data.path` in the config points to an existing parquet file.
+- For GPU runs, ensure PyTorch and CUDA versions match your drivers.
+- Logs and model checkpoints are written to the `benchmark/.../results/` folders unless overridden by config.
 
-### Code Quality Standards
+**Contributing**
 
-- **Linting:** Ruff enforces PEP 8 style with additional rules
-- **Formatting:** Ruff formatter (100 char line length)
-- **Type hints:** Required for all functions (checked by mypy)
-- **Tests:** Maintain >80% code coverage
-- **Documentation:** Docstrings for all public APIs (Google style)
+- Create a branch: `git checkout -b feature/my-feature`
+- Run `pre-commit run --all-files` and tests
+- Commit and push, then open a pull request
 
-## License
+**License**
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Acknowledgments
-
-- ZHAW for supporting this Bachelor's thesis research
-- RDKit for molecular structure handling
-- PyTorch for deep learning framework
-
+MIT — see [LICENSE](LICENSE)

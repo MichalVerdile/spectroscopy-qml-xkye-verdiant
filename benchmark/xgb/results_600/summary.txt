@@ -1,0 +1,136 @@
+================================================================================
+Model Evaluation Summary
+================================================================================
+
+Result: neg_msms_test
+  Accuracy:           0.0263
+  F1 Score (micro):   0.6377
+  F1 Score (macro):   0.1120
+  F1 Score (weighted): 0.5268
+  F1 Score (samples): 0.6325
+  Precision (micro):  0.7743
+  Recall (micro):     0.5421
+  Precision (macro):  0.4194
+  Recall (macro):     0.1065
+  Precision (weighted): 0.7372
+  Recall (weighted): 0.5421
+  Subset Accuracy:    0.0263
+  Hamming Accuracy:   0.9205
+
+  Bootstrap Confidence Intervals:
+    Method: percentile bootstrap over evaluation samples, n_bootstrap=2000, ci_level=0.950, seed=42
+    accuracy: point=0.0263, CI=[0.0252, 0.0275], bootstrap_std=0.0006
+    subset_accuracy: point=0.0263, CI=[0.0252, 0.0275], bootstrap_std=0.0006
+    f1_micro: point=0.6377, CI=[0.6366, 0.6389], bootstrap_std=0.0006
+    f1_macro: point=0.1120, CI=[0.1113, 0.1128], bootstrap_std=0.0004
+    f1_weighted: point=0.5268, CI=[0.5254, 0.5284], bootstrap_std=0.0007
+    precision_micro: point=0.7743, CI=[0.7728, 0.7758], bootstrap_std=0.0008
+    precision_macro: point=0.4194, CI=[0.3302, 0.4371], bootstrap_std=0.0275
+    precision_weighted: point=0.7372, CI=[0.7132, 0.7477], bootstrap_std=0.0088
+    recall_micro: point=0.5421, CI=[0.5409, 0.5433], bootstrap_std=0.0006
+    recall_macro: point=0.1065, CI=[0.1060, 0.1069], bootstrap_std=0.0002
+    recall_weighted: point=0.5421, CI=[0.5409, 0.5433], bootstrap_std=0.0006
+    hamming_accuracy: point=0.9205, CI=[0.9202, 0.9207], bootstrap_std=0.0001
+    f1_samples: point=0.6325, CI=[0.6313, 0.6338], bootstrap_std=0.0006
+    Bootstrap CI CSV: benchmark/xgb/results_600/neg_msms_test_bootstrap_confidence_intervals.csv
+    Bootstrap CI JSON: benchmark/xgb/results_600/neg_msms_test_bootstrap_confidence_intervals.json
+
+Result: neg_msms_val
+  Accuracy:           0.0268
+  F1 Score (micro):   0.6374
+  F1 Score (macro):   0.1122
+  F1 Score (weighted): 0.5268
+  F1 Score (samples): 0.6323
+  Precision (micro):  0.7741
+  Recall (micro):     0.5418
+  Precision (macro):  0.3751
+  Recall (macro):     0.1065
+  Precision (weighted): 0.7264
+  Recall (weighted): 0.5418
+  Subset Accuracy:    0.0268
+  Hamming Accuracy:   0.9204
+
+  Bootstrap Confidence Intervals:
+    Method: percentile bootstrap over evaluation samples, n_bootstrap=2000, ci_level=0.950, seed=42
+    accuracy: point=0.0268, CI=[0.0257, 0.0279], bootstrap_std=0.0006
+    subset_accuracy: point=0.0268, CI=[0.0257, 0.0279], bootstrap_std=0.0006
+    f1_micro: point=0.6374, CI=[0.6363, 0.6386], bootstrap_std=0.0006
+    f1_macro: point=0.1122, CI=[0.1114, 0.1131], bootstrap_std=0.0004
+    f1_weighted: point=0.5268, CI=[0.5254, 0.5282], bootstrap_std=0.0007
+    precision_micro: point=0.7741, CI=[0.7725, 0.7756], bootstrap_std=0.0008
+    precision_macro: point=0.3751, CI=[0.3133, 0.4019], bootstrap_std=0.0232
+    precision_weighted: point=0.7264, CI=[0.7071, 0.7409], bootstrap_std=0.0086
+    recall_micro: point=0.5418, CI=[0.5406, 0.5430], bootstrap_std=0.0006
+    recall_macro: point=0.1065, CI=[0.1061, 0.1070], bootstrap_std=0.0002
+    recall_weighted: point=0.5418, CI=[0.5406, 0.5430], bootstrap_std=0.0006
+    hamming_accuracy: point=0.9204, CI=[0.9201, 0.9207], bootstrap_std=0.0001
+    f1_samples: point=0.6323, CI=[0.6310, 0.6335], bootstrap_std=0.0006
+    Bootstrap CI CSV: benchmark/xgb/results_600/neg_msms_val_bootstrap_confidence_intervals.csv
+    Bootstrap CI JSON: benchmark/xgb/results_600/neg_msms_val_bootstrap_confidence_intervals.json
+
+Result: pos_msms_test
+  Accuracy:           0.0265
+  F1 Score (micro):   0.6345
+  F1 Score (macro):   0.1049
+  F1 Score (weighted): 0.5227
+  F1 Score (samples): 0.6281
+  Precision (micro):  0.8061
+  Recall (micro):     0.5232
+  Precision (macro):  0.4100
+  Recall (macro):     0.0990
+  Precision (weighted): 0.7381
+  Recall (weighted): 0.5232
+  Subset Accuracy:    0.0265
+  Hamming Accuracy:   0.9222
+
+  Bootstrap Confidence Intervals:
+    Method: percentile bootstrap over evaluation samples, n_bootstrap=2000, ci_level=0.950, seed=42
+    accuracy: point=0.0265, CI=[0.0254, 0.0277], bootstrap_std=0.0006
+    subset_accuracy: point=0.0265, CI=[0.0254, 0.0277], bootstrap_std=0.0006
+    f1_micro: point=0.6345, CI=[0.6334, 0.6357], bootstrap_std=0.0006
+    f1_macro: point=0.1049, CI=[0.1038, 0.1062], bootstrap_std=0.0006
+    f1_weighted: point=0.5227, CI=[0.5213, 0.5241], bootstrap_std=0.0007
+    precision_micro: point=0.8061, CI=[0.8045, 0.8077], bootstrap_std=0.0008
+    precision_macro: point=0.4100, CI=[0.3399, 0.4281], bootstrap_std=0.0230
+    precision_weighted: point=0.7381, CI=[0.7172, 0.7473], bootstrap_std=0.0070
+    recall_micro: point=0.5232, CI=[0.5220, 0.5245], bootstrap_std=0.0006
+    recall_macro: point=0.0990, CI=[0.0984, 0.0997], bootstrap_std=0.0003
+    recall_weighted: point=0.5232, CI=[0.5220, 0.5245], bootstrap_std=0.0006
+    hamming_accuracy: point=0.9222, CI=[0.9220, 0.9225], bootstrap_std=0.0001
+    f1_samples: point=0.6281, CI=[0.6269, 0.6293], bootstrap_std=0.0006
+    Bootstrap CI CSV: benchmark/xgb/results_600/pos_msms_test_bootstrap_confidence_intervals.csv
+    Bootstrap CI JSON: benchmark/xgb/results_600/pos_msms_test_bootstrap_confidence_intervals.json
+
+Result: pos_msms_val
+  Accuracy:           0.0262
+  F1 Score (micro):   0.6350
+  F1 Score (macro):   0.1055
+  F1 Score (weighted): 0.5231
+  F1 Score (samples): 0.6291
+  Precision (micro):  0.8067
+  Recall (micro):     0.5235
+  Precision (macro):  0.4509
+  Recall (macro):     0.0993
+  Precision (weighted): 0.7443
+  Recall (weighted): 0.5235
+  Subset Accuracy:    0.0262
+  Hamming Accuracy:   0.9223
+
+  Bootstrap Confidence Intervals:
+    Method: percentile bootstrap over evaluation samples, n_bootstrap=2000, ci_level=0.950, seed=42
+    accuracy: point=0.0262, CI=[0.0251, 0.0273], bootstrap_std=0.0006
+    subset_accuracy: point=0.0262, CI=[0.0251, 0.0273], bootstrap_std=0.0006
+    f1_micro: point=0.6350, CI=[0.6337, 0.6362], bootstrap_std=0.0006
+    f1_macro: point=0.1055, CI=[0.1041, 0.1068], bootstrap_std=0.0007
+    f1_weighted: point=0.5231, CI=[0.5217, 0.5245], bootstrap_std=0.0007
+    precision_micro: point=0.8067, CI=[0.8052, 0.8083], bootstrap_std=0.0008
+    precision_macro: point=0.4509, CI=[0.3878, 0.4626], bootstrap_std=0.0211
+    precision_weighted: point=0.7443, CI=[0.7301, 0.7534], bootstrap_std=0.0060
+    recall_micro: point=0.5235, CI=[0.5222, 0.5248], bootstrap_std=0.0006
+    recall_macro: point=0.0993, CI=[0.0986, 0.1000], bootstrap_std=0.0004
+    recall_weighted: point=0.5235, CI=[0.5222, 0.5248], bootstrap_std=0.0006
+    hamming_accuracy: point=0.9223, CI=[0.9220, 0.9226], bootstrap_std=0.0001
+    f1_samples: point=0.6291, CI=[0.6278, 0.6303], bootstrap_std=0.0006
+    Bootstrap CI CSV: benchmark/xgb/results_600/pos_msms_val_bootstrap_confidence_intervals.csv
+    Bootstrap CI JSON: benchmark/xgb/results_600/pos_msms_val_bootstrap_confidence_intervals.json
+

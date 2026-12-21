@@ -1,0 +1,501 @@
+sample_index,num_false_negatives,num_false_positives,error_count,true_labels,predicted_labels,false_negative_labels,false_positive_labels
+16189,5,4,9,Alkane | Alkene | Amine | Arene | Enamine | Imine | Ketone | Sulfone,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Sulfonamide,Alkene | Enamine | Imine | Ketone | Sulfone,Ester | Ether | Haloalkane | Sulfonamide
+37527,9,0,9,Acid anhydride | Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Enol | Ester | Ether | Ketone,Alkane | Arene,Acid anhydride | Alcohol | Alkene | Amine | Enamine | Enol | Ester | Ether | Ketone,
+93099,8,1,9,Acid anhydride | Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Enol | Ester | Ether | Ketone,Alkane | Alkene | Amide | Arene,Acid anhydride | Alcohol | Amine | Enamine | Enol | Ester | Ether | Ketone,Amide
+137516,7,2,9,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Haloalkane | Imine | Ketone,Alcohol | Alkane | Amide | Amine | Arene,Alkene | Enol | Ester | Ether | Haloalkane | Imine | Ketone,Amide | Amine
+2609,7,1,8,Alkane | Alkene | Amine | Arene | Ester | Ether | Haloalkane | Hydrazine | Imine | Sulfide,Alkane | Alkene | Ether | Ketone,Amine | Arene | Ester | Haloalkane | Hydrazine | Imine | Sulfide,Ketone
+10257,3,5,8,Alcohol | Alkane | Alkene | Arene | Enol | Ketone,Alcohol | Alkane | Amide | Arene | Ester | Ether | Haloalkane | Phenol,Alkene | Enol | Ketone,Amide | Ester | Ether | Haloalkane | Phenol
+26740,8,0,8,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Carboxylic acid | Enamine | Ester | Ether | Hydrazine | Imine | Sulfide,Alcohol | Alkane | Amide | Arene | Carboxylic acid,Alkene | Amine | Enamine | Ester | Ether | Hydrazine | Imine | Sulfide,
+29520,6,2,8,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Haloalkane | Ketone,Alkane | Amide | Ether | Haloalkane | Nitrile,Alkene | Amine | Arene | Enamine | Ester | Ketone,Amide | Nitrile
+57658,3,5,8,Alkane | Amide | Haloalkane | Sulfide,Alkane | Alkene | Amine | Enamine | Ester | Ether,Amide | Haloalkane | Sulfide,Alkene | Amine | Enamine | Ester | Ether
+68122,6,2,8,Alcohol | Alkane | Alkene | Amide | Amine | Carboxylic acid | Enamine | Sulfide | Thioamide,Alcohol | Alkane | Carbamate | Carboxylic acid | Ether,Alkene | Amide | Amine | Enamine | Sulfide | Thioamide,Carbamate | Ether
+71682,7,1,8,Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Ketone | Phenol | Sulfide,Alcohol | Alkane | Amide | Arene | Phenol,Alkene | Amine | Enamine | Ester | Ether | Ketone | Sulfide,Amide
+73351,7,1,8,Acid anhydride | Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Enol | Ester | Ether | Ketone | Thiol,Alcohol | Alkane | Amine | Arene | Phenol | Thiol,Acid anhydride | Alkene | Enamine | Enol | Ester | Ether | Ketone,Phenol
+75093,7,1,8,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Haloalkane | Ketone | Sulfide,Alkane | Amide | Amine | Arene,Alkene | Enamine | Ester | Ether | Haloalkane | Ketone | Sulfide,Amide
+81620,4,4,8,Alcohol | Alkane | Alkene | Amide | Ester | Ether | Phenol | Sulfide,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Carboxylic acid | Enamine,Ester | Ether | Phenol | Sulfide,Amine | Arene | Carboxylic acid | Enamine
+97738,7,1,8,Alcohol | Alkane | Alkene | Amine | Arene | Enol | Ester | Ether | Haloalkane | Ketone | Sulfonamide,Alkane | Amide | Amine | Arene | Haloalkane,Alcohol | Alkene | Enol | Ester | Ether | Ketone | Sulfonamide,Amide
+100799,7,1,8,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Haloalkane | Phenol,Alcohol | Alkane | Ketone,Alkene | Arene | Enol | Ester | Ether | Haloalkane | Phenol,Ketone
+101160,6,2,8,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Ketone | Sulfide,Alkane | Arene | Ester | Ether,Alkene | Amine | Enamine | Haloalkane | Ketone | Sulfide,Ester | Ether
+109831,6,2,8,Alkane | Alkene | Amide | Carbamate | Enamine | Ether | Haloalkane | Imide,Alkane | Amine | Ester | Ether,Alkene | Amide | Carbamate | Enamine | Haloalkane | Imide,Amine | Ester
+121384,2,6,8,Alcohol | Alkane | Haloalkane | Sulfide,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Phenol,Haloalkane | Sulfide,Alkene | Arene | Enol | Ester | Ether | Phenol
+128405,6,2,8,Alkane | Alkene | Amide | Amine | Arene | Enamine | Haloalkane | Sulfide,Alkane | Arene | Ester | Ether,Alkene | Amide | Amine | Enamine | Haloalkane | Sulfide,Ester | Ether
+132177,7,1,8,Alkane | Alkene | Amide | Amine | Arene | Enamine | Ether | Sulfide | Thioamide,Alkane | Arene | Haloalkane,Alkene | Amide | Amine | Enamine | Ether | Sulfide | Thioamide,Haloalkane
+133637,4,4,8,Alkane | Amine | Haloalkane | Nitrile | Sulfonamide,Alkane | Alkene | Ester | Ether | Sulfide,Amine | Haloalkane | Nitrile | Sulfonamide,Alkene | Ester | Ether | Sulfide
+153698,4,4,8,Alkane | Amide | Amine | Arene | Haloalkane | Sulfide | Sulfonamide,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether,Amide | Haloalkane | Sulfide | Sulfonamide,Alkene | Enamine | Ester | Ether
+226,6,1,7,Alcohol | Alkane | Amide | Amine | Arene | Ester | Ether | Imide | Sulfonamide,Alcohol | Alkane | Arene | Sulfone,Amide | Amine | Ester | Ether | Imide | Sulfonamide,Sulfone
+1115,6,1,7,Alcohol | Alkane | Alkene | Amide | Arene | Enamine | Enol | Ether,Alcohol | Arene | Phenol,Alkane | Alkene | Amide | Enamine | Enol | Ether,Phenol
+3712,3,4,7,Alkane | Amide | Amine | Arene | Haloalkane,Alkane | Alkene | Amide | Ester | Ether | Ketone,Amine | Arene | Haloalkane,Alkene | Ester | Ether | Ketone
+4126,4,3,7,Aldehyde | Alkane | Alkene | Ether,Arene | Haloalkane | Sulfone,Aldehyde | Alkane | Alkene | Ether,Arene | Haloalkane | Sulfone
+4225,5,2,7,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Sulfide | Thioamide,Alcohol | Alkane | Arene | Haloalkane | Phenol,Alkene | Amide | Enol | Sulfide | Thioamide,Haloalkane | Phenol
+5713,6,1,7,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enamine | Enol | Sulfide | Sulfonamide,Alcohol | Alkane | Amine | Arene | Haloalkane,Alkene | Amide | Enamine | Enol | Sulfide | Sulfonamide,Haloalkane
+11049,6,1,7,Alkane | Alkene | Amine | Enamine | Ester | Ether | Haloalkane,Alkane | Amide,Alkene | Amine | Enamine | Ester | Ether | Haloalkane,Amide
+11110,5,2,7,Alkane | Alkene | Arene | Ether | Imine | Ketone | Sulfoxide,Alkane | Amide | Arene | Haloalkane,Alkene | Ether | Imine | Ketone | Sulfoxide,Amide | Haloalkane
+11559,5,2,7,Alkene | Amide | Amine | Enamine | Ketone | Sulfide,Arene | Haloalkane | Sulfide,Alkene | Amide | Amine | Enamine | Ketone,Arene | Haloalkane
+11820,5,2,7,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Ketone,Alcohol | Alkane | Amide | Arene | Phenol,Alkene | Enol | Ester | Ether | Ketone,Amide | Phenol
+13296,6,1,7,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Haloalkane | Imide | Sulfide,Alcohol | Alkane | Amine | Arene,Alkene | Amide | Enol | Haloalkane | Imide | Sulfide,Amine
+15618,4,3,7,Alkane | Amide | Ester | Ether | Sulfide,Alkane | Alkene | Arene | Haloalkane,Amide | Ester | Ether | Sulfide,Alkene | Arene | Haloalkane
+19900,5,2,7,Alkane | Alkene | Amide | Amine | Enamine | Imide | Sulfide,Alkane | Amine | Arene | Ether,Alkene | Amide | Enamine | Imide | Sulfide,Arene | Ether
+22392,5,2,7,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Sulfide,Alcohol | Alkane | Amine | Arene | Carboxylic acid,Alkene | Enol | Ester | Ether | Sulfide,Amine | Carboxylic acid
+23852,5,2,7,Alkane | Amine | Arene | Ester | Ether | Sulfide,Alkane | Alkene | Amide,Amine | Arene | Ester | Ether | Sulfide,Alkene | Amide
+25798,4,3,7,Alkane | Alkene | Amine | Enamine | Ketone | Sulfide,Alkane | Amide | Amine | Ether | Haloalkane,Alkene | Enamine | Ketone | Sulfide,Amide | Ether | Haloalkane
+27861,4,3,7,Alkane | Amine | Arene | Haloalkane | Hydrazone | Sulfonamide,Alkane | Arene | Ester | Ether | Sulfone,Amine | Haloalkane | Hydrazone | Sulfonamide,Ester | Ether | Sulfone
+32303,6,1,7,Alkane | Alkene | Amide | Ether | Haloalkane | Imide | Ketone | Sulfide,Alkane | Arene | Haloalkane,Alkene | Amide | Ether | Imide | Ketone | Sulfide,Arene
+32949,5,2,7,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Ketone | Nitrile,Alkane | Arene | Carbamate | Ether | Haloalkane,Alkene | Amine | Enamine | Ketone | Nitrile,Carbamate | Ether
+33491,4,3,7,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Ketone,Alkane | Amide | Arene | Ester | Ether | Haloalkane,Alkene | Amine | Enamine | Ketone,Amide | Ester | Ether
+34125,5,2,7,Alkane | Alkene | Amine | Arene | Enamine | Ether | Ketone | Sulfide,Alkane | Amide | Arene | Ether | Haloalkane,Alkene | Amine | Enamine | Ketone | Sulfide,Amide | Haloalkane
+35058,4,3,7,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enol | Ketone,Alkane | Amide | Amine | Arene | Ether | Sulfide | Sulfonamide,Alcohol | Alkene | Enol | Ketone,Ether | Sulfide | Sulfonamide
+35331,4,3,7,Alkane | Alkene | Amide | Arene | Enamine | Nitrile | Sulfonamide,Alkane | Arene | Ester | Ether | Nitrile | Sulfone,Alkene | Amide | Enamine | Sulfonamide,Ester | Ether | Sulfone
+35757,5,2,7,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enamine | Haloalkane | Sulfide,Alcohol | Alkane | Arene | Carbamate | Ether | Haloalkane,Alkene | Amide | Amine | Enamine | Sulfide,Carbamate | Ether
+38756,5,2,7,Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Enol | Ester | Ether | Sulfide | Sulfonamide,Alcohol | Alkane | Amine | Arene | Ester | Ether | Haloalkane | Phenol,Alkene | Enamine | Enol | Sulfide | Sulfonamide,Haloalkane | Phenol
+42404,5,2,7,Alcohol | Alkane | Alkene | Amide | Arene | Carbamate | Enol | Ether | Haloalkane | Imide,Alcohol | Alkane | Arene | Carbamate | Ether | Ketone | Phenol,Alkene | Amide | Enol | Haloalkane | Imide,Ketone | Phenol
+43018,3,4,7,Alkane | Alkene | Amine | Arene | Haloalkane | Sulfide | Sulfone,Alkane | Amide | Amine | Arene | Ester | Ether | Haloalkane | Sulfonamide,Alkene | Sulfide | Sulfone,Amide | Ester | Ether | Sulfonamide
+47300,4,3,7,Alcohol | Alkane | Amine | Arene | Haloalkane | Phenol | Sulfonamide,Alcohol | Alkane | Amide | Arene | Ether | Sulfone,Amine | Haloalkane | Phenol | Sulfonamide,Amide | Ether | Sulfone
+47665,5,2,7,Alcohol | Alkene | Amine | Enamine | Enol | Hydrazine,Alcohol | Arene | Phenol,Alkene | Amine | Enamine | Enol | Hydrazine,Arene | Phenol
+49682,5,2,7,Alkane | Alkene | Amine | Enamine | Haloalkane | Hydrazine | Sulfide,Alkane | Ester | Ether | Sulfide,Alkene | Amine | Enamine | Haloalkane | Hydrazine,Ester | Ether
+55641,5,2,7,Alkane | Amide | Amine | Haloalkane | Imide | Sulfide,Alkane | Carbamate | Ether,Amide | Amine | Haloalkane | Imide | Sulfide,Carbamate | Ether
+56249,5,2,7,Alcohol | Alkane | Alkene | Amine | Arene | Enol | Ketone | Thioamide,Alcohol | Alkane | Amide | Arene | Phenol,Alkene | Amine | Enol | Ketone | Thioamide,Amide | Phenol
+62176,2,5,7,Alkane | Alkene | Amide | Arene | Imide,Alkane | Alkene | Amine | Arene | Ester | Ether | Sulfide | Sulfonamide,Amide | Imide,Amine | Ester | Ether | Sulfide | Sulfonamide
+62247,5,2,7,Alkane | Arene | Carbamate | Ether | Haloalkane | Sulfide | Sulfonamide,Alkane | Amine | Ether | Sulfonate,Arene | Carbamate | Haloalkane | Sulfide | Sulfonamide,Amine | Sulfonate
+65150,2,5,7,Aldehyde | Alkane | Amine | Sulfide,Alkane | Alkene | Amine | Arene | Ester | Ether | Haloalkane,Aldehyde | Sulfide,Alkene | Arene | Ester | Ether | Haloalkane
+67251,5,2,7,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Haloalkane | Ketone,Alkane | Alkene | Amide | Amine | Arene | Sulfone,Enamine | Ester | Ether | Haloalkane | Ketone,Amide | Sulfone
+68003,2,5,7,Alcohol | Alkane | Ketone | Phenol,Alcohol | Alkane | Arene | Carboxylic acid | Ester | Ether | Haloalkane,Ketone | Phenol,Arene | Carboxylic acid | Ester | Ether | Haloalkane
+72432,6,1,7,Alcohol | Alkane | Alkene | Amide | Amine | Hydrazine | Phenol | Sulfide | Thioamide,Alcohol | Alkane | Amine | Sulfoxide,Alkene | Amide | Hydrazine | Phenol | Sulfide | Thioamide,Sulfoxide
+72840,3,4,7,Alcohol | Alkane | Alkene | Amine | Arene | Ketone | Phenol,Alcohol | Alkane | Amide | Arene | Ester | Ether | Haloalkane | Phenol,Alkene | Amine | Ketone,Amide | Ester | Ether | Haloalkane
+76145,6,1,7,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enol | Haloalkane | Ketone | Phenol,Alcohol | Alkane | Amide | Ether | Phenol,Alkene | Amine | Arene | Enol | Haloalkane | Ketone,Ether
+77470,6,1,7,Acid anhydride | Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Enol | Ester | Ether | Haloalkane | Ketone,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Ketone,Acid anhydride | Amine | Enamine | Ester | Ether | Haloalkane,Amide
+79958,3,4,7,Alcohol | Alkane | Alkene | Amide | Arene | Carboxylic acid | Enol | Sulfonamide,Alcohol | Alkane | Amine | Arene | Carboxylic acid | Ether | Haloalkane | Sulfide | Sulfonamide,Alkene | Amide | Enol,Amine | Ether | Haloalkane | Sulfide
+80324,4,3,7,Alkane | Amine | Arene | Ether | Haloalkane | Ketone,Alcohol | Alkane | Amide | Arene | Phenol,Amine | Ether | Haloalkane | Ketone,Alcohol | Amide | Phenol
+80374,2,5,7,Alkane | Amide | Haloalkane,Alkane | Alkene | Ester | Ether | Ketone | Sulfide,Amide | Haloalkane,Alkene | Ester | Ether | Ketone | Sulfide
+83984,5,2,7,Alkane | Alkene | Amine | Arene | Enamine | Ketone | Sulfone,Alkane | Amide | Arene | Imide,Alkene | Amine | Enamine | Ketone | Sulfone,Amide | Imide
+85195,3,4,7,Alkane | Alkene | Amine | Arene | Enamine | Sulfide,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Sulfonamide,Alkene | Enamine | Sulfide,Ester | Ether | Haloalkane | Sulfonamide
+85564,3,4,7,Alcohol | Alkane | Alkene | Enol | Ketone,Alcohol | Alkane | Arene | Ester | Ether | Phenol,Alkene | Enol | Ketone,Arene | Ester | Ether | Phenol
+86505,2,5,7,Alkane | Amide | Sulfide,Alkane | Alkene | Arene | Ester | Ether | Ketone,Amide | Sulfide,Alkene | Arene | Ester | Ether | Ketone
+87335,4,3,7,Alkane | Alkene | Amine | Enamine | Hydrazine | Imine | Sulfoxide,Alkane | Amine | Arene | Ether | Sulfide | Sulfoxide,Alkene | Enamine | Hydrazine | Imine,Arene | Ether | Sulfide
+88108,6,1,7,Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Enol | Haloalkane | Hydrazone,Alcohol | Alkane | Arene | Phenol,Alkene | Amine | Enamine | Enol | Haloalkane | Hydrazone,Phenol
+90766,4,3,7,Alcohol | Alkane | Alkene | Amine | Arene | Carboxylic acid | Haloalkane,Alkane | Amide | Arene | Ether | Haloalkane | Sulfide,Alcohol | Alkene | Amine | Carboxylic acid,Amide | Ether | Sulfide
+91635,4,3,7,Alcohol | Alkane | Alkene | Amine | Arene | Enol | Ketone | Sulfide | Thioamide,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Haloalkane | Phenol,Amine | Ketone | Sulfide | Thioamide,Amide | Haloalkane | Phenol
+93293,4,3,7,Alkane | Alkene | Amide | Amine | Arene | Enamine | Sulfide,Alkane | Amide | Arene | Ester | Ether | Haloalkane,Alkene | Amine | Enamine | Sulfide,Ester | Ether | Haloalkane
+94761,2,5,7,Alcohol | Alkane | Alkyne | Arene | Ether | Sulfonate,Alcohol | Alkane | Alkene | Amine | Arene | Enol | Ether | Phenol | Sulfonamide,Alkyne | Sulfonate,Alkene | Amine | Enol | Phenol | Sulfonamide
+95412,3,4,7,Alkane | Amide | Arene | Sulfide | Sulfonamide,Alkane | Arene | Ester | Ether | Haloalkane | Sulfone,Amide | Sulfide | Sulfonamide,Ester | Ether | Haloalkane | Sulfone
+96294,5,2,7,Alkane | Alkene | Arene | Ether | Haloalkane | Imine | Ketone | Sulfone,Alkane | Arene | Ester | Ether | Sulfide,Alkene | Haloalkane | Imine | Ketone | Sulfone,Ester | Sulfide
+100038,3,4,7,Alkane | Alkene | Amine | Arene | Enamine | Ketone,Alkane | Amide | Amine | Arene | Carbamate | Ether | Haloalkane,Alkene | Enamine | Ketone,Amide | Carbamate | Ether | Haloalkane
+101253,5,2,7,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Ester | Ether | Ketone,Alcohol | Alkane | Arene | Ether | Haloalkane | Phenol,Alkene | Amide | Enol | Ester | Ketone,Haloalkane | Phenol
+102733,4,3,7,Alkane | Alkene | Amine | Enamine | Haloalkane | Imine,Alcohol | Alkane | Ester | Ether | Haloalkane,Alkene | Amine | Enamine | Imine,Alcohol | Ester | Ether
+103270,4,3,7,Alkane | Amide | Arene | Ether | Sulfide,Alkane | Amine | Haloalkane | Thioamide,Amide | Arene | Ether | Sulfide,Amine | Haloalkane | Thioamide
+109226,4,3,7,Alcohol | Alkane | Alkene | Amide | Haloalkane | Sulfide,Alcohol | Alkane | Amine | Arene | Ether,Alkene | Amide | Haloalkane | Sulfide,Amine | Arene | Ether
+112789,4,3,7,Alcohol | Alkane | Amine | Arene | Haloalkane | Phenol,Alkene | Arene | Haloalkane | Ketone | Sulfide,Alcohol | Alkane | Amine | Phenol,Alkene | Ketone | Sulfide
+117027,3,4,7,Alcohol | Alkane | Ester | Ether | Phenol,Alcohol | Alkane | Arene | Carboxylic acid | Haloalkane | Ketone,Ester | Ether | Phenol,Arene | Carboxylic acid | Haloalkane | Ketone
+119336,4,3,7,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Ester | Ether | Haloalkane,Alcohol | Alkane | Alkene | Amine | Arene | Carboxylic acid | Haloalkane | Sulfide,Amide | Enol | Ester | Ether,Amine | Carboxylic acid | Sulfide
+125731,5,2,7,Alkane | Amide | Amine | Arene | Haloalkane | Hydrazone | Sulfide,Alkane | Arene | Ester | Ether,Amide | Amine | Haloalkane | Hydrazone | Sulfide,Ester | Ether
+136210,4,3,7,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enamine | Ketone | Phenol,Alcohol | Alkane | Amide | Arene | Ether | Haloalkane | Phenol | Sulfide,Alkene | Amine | Enamine | Ketone,Ether | Haloalkane | Sulfide
+139059,4,3,7,Alkane | Amine | Arene | Carbamate | Ether | Ketone | Thioamide,Alkane | Amide | Amine | Arene | Haloalkane | Hydrazine,Carbamate | Ether | Ketone | Thioamide,Amide | Haloalkane | Hydrazine
+140734,5,2,7,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Ketone | Sulfone,Alkane | Amide | Amine | Arene | Sulfide,Alkene | Enamine | Haloalkane | Ketone | Sulfone,Amide | Sulfide
+141208,5,2,7,Alkane | Alkene | Amide | Amine | Arene | Ether | Haloalkane | Hydrazine | Imide,Alkane | Alkene | Amine | Enamine | Haloalkane | Sulfide,Amide | Arene | Ether | Hydrazine | Imide,Enamine | Sulfide
+144069,6,1,7,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Thioamide,Alkane | Amide | Arene,Alkene | Amine | Enamine | Ester | Ether | Thioamide,Amide
+144176,6,1,7,Alkane | Alkene | Amine | Enamine | Ether | Haloalkane | Ketone,Alkane | Nitrile,Alkene | Amine | Enamine | Ether | Haloalkane | Ketone,Nitrile
+145744,4,3,7,Alcohol | Alkane | Alkene | Amide | Enol | Sulfide | Sulfone,Alcohol | Alkane | Amine | Carboxylic acid | Sulfide | Sulfonamide,Alkene | Amide | Enol | Sulfone,Amine | Carboxylic acid | Sulfonamide
+149144,5,2,7,Alcohol | Alkane | Alkene | Arene | Enol | Ketone | Sulfoxide,Alkane | Arene | Haloalkane | Sulfide,Alcohol | Alkene | Enol | Ketone | Sulfoxide,Haloalkane | Sulfide
+150106,5,2,7,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Nitrile | Sulfide | Sulfone,Alkane | Arene | Ester | Ether | Haloalkane | Sulfone,Alkene | Amine | Enamine | Nitrile | Sulfide,Ester | Ether
+150754,5,2,7,Alkane | Alkene | Amide | Amine | Carbamate | Ether | Sulfide,Alkane | Amine | Arene | Haloalkane,Alkene | Amide | Carbamate | Ether | Sulfide,Arene | Haloalkane
+151147,2,5,7,Alkane | Amide | Ketone | Sulfide,Alkane | Alkene | Amide | Amine | Enamine | Ester | Ether,Ketone | Sulfide,Alkene | Amine | Enamine | Ester | Ether
+151180,6,1,7,Alcohol | Alkane | Alkene | Amine | Enol | Ketone | Sulfide | Thioamide,Alcohol | Alkane | Phenol,Alkene | Amine | Enol | Ketone | Sulfide | Thioamide,Phenol
+154848,4,3,7,Alkane | Amide | Arene | Hydrazone | Ketone | Sulfoxide,Alkane | Alkene | Ester | Ether | Ketone,Amide | Arene | Hydrazone | Sulfoxide,Alkene | Ester | Ether
+554,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Enol | Ester | Ether | Haloalkane | Sulfonamide,Alcohol | Alkane | Amine | Arene | Phenol | Sulfonamide,Alkene | Enol | Ester | Ether | Haloalkane,Phenol
+1692,4,2,6,Alkane | Amine | Carbamate | Ether | Haloalkane | Hydrazine | Thioamide,Alkane | Carbamate | Ester | Ether | Sulfide,Amine | Haloalkane | Hydrazine | Thioamide,Ester | Sulfide
+1745,4,2,6,Alkane | Amine | Arene | Ester | Ether | Hydrazone | Sulfide,Alkane | Alkene | Amine | Arene | Haloalkane,Ester | Ether | Hydrazone | Sulfide,Alkene | Haloalkane
+3648,5,1,6,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Haloalkane | Ketone | Nitrile,Alcohol | Alkane | Arene | Haloalkane | Phenol,Alkene | Amide | Enol | Ketone | Nitrile,Phenol
+4493,6,0,6,Alkane | Alkene | Amine | Enamine | Ester | Ether | Haloalkane | Sulfide | Thiol,Alkane | Amine | Thiol,Alkene | Enamine | Ester | Ether | Haloalkane | Sulfide,
+5603,3,3,6,Alcohol | Alkane | Alkene | Ester | Ether | Phenol,Alcohol | Alkane | Arene | Carboxylic acid | Ether | Sulfide,Alkene | Ester | Phenol,Arene | Carboxylic acid | Sulfide
+5992,2,4,6,Aldehyde | Alkane | Amide,Alkane | Arene | Ether | Haloalkane | Sulfide,Aldehyde | Amide,Arene | Ether | Haloalkane | Sulfide
+6410,4,2,6,Alcohol | Alkane | Alkene | Enol | Ester | Ether | Ketone,Alcohol | Alkane | Arene | Ketone | Phenol,Alkene | Enol | Ester | Ether,Arene | Phenol
+6876,3,3,6,Aldehyde | Alkane | Ester | Ether,Alkane | Haloalkane | Ketone | Sulfide,Aldehyde | Ester | Ether,Haloalkane | Ketone | Sulfide
+7391,5,1,6,Alkane | Alkene | Amine | Arene | Ether | Ketone | Sulfide,Alkane | Amide | Arene,Alkene | Amine | Ether | Ketone | Sulfide,Amide
+7777,4,2,6,Alcohol | Alkane | Amine | Arene | Carbamate | Ether | Haloalkane | Ketone | Sulfide | Sulfonamide,Alcohol | Alkane | Amine | Arene | Ester | Ether | Phenol | Sulfonamide,Carbamate | Haloalkane | Ketone | Sulfide,Ester | Phenol
+7831,3,3,6,Alkane | Alkene | Amine | Carbamate | Ether | Imine | Thioamide,Alkane | Amine | Arene | Carbamate | Ether | Haloalkane | Sulfide,Alkene | Imine | Thioamide,Arene | Haloalkane | Sulfide
+7962,3,3,6,Alkane | Amide | Amine | Arene | Imide | Nitrile,Alkane | Amine | Arene | Ether | Haloalkane | Ketone,Amide | Imide | Nitrile,Ether | Haloalkane | Ketone
+8107,4,2,6,Acyl halide | Alkane | Amide | Arene | Ether | Haloalkane,Alkane | Ether | Ketone | Sulfide,Acyl halide | Amide | Arene | Haloalkane,Ketone | Sulfide
+9683,4,2,6,Alkane | Amine | Arene | Ester | Ether | Sulfide,Alkane | Amide | Arene | Haloalkane,Amine | Ester | Ether | Sulfide,Amide | Haloalkane
+9816,6,0,6,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Carboxylic acid | Enamine | Ester | Ether | Haloalkane | Sulfide,Alcohol | Alkane | Amide | Amine | Arene | Carboxylic acid,Alkene | Enamine | Ester | Ether | Haloalkane | Sulfide,
+9850,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Sulfide,Alcohol | Alkane | Arene | Ether,Alkene | Amine | Enamine | Haloalkane | Sulfide,Ether
+10755,5,1,6,Alkane | Alkene | Amide | Arene | Haloalkane | Sulfide | Thioamide,Alkane | Arene | Ether,Alkene | Amide | Haloalkane | Sulfide | Thioamide,Ether
+11267,4,2,6,Alkane | Alkene | Amide | Arene | Ester | Ether | Sulfide | Thioamide,Alkane | Amine | Arene | Carbamate | Ether | Thioamide,Alkene | Amide | Ester | Sulfide,Amine | Carbamate
+11289,4,2,6,Aldehyde | Alkane | Alkene | Amide | Arene | Ester | Ether,Alkane | Amine | Arene | Ether | Sulfide,Aldehyde | Alkene | Amide | Ester,Amine | Sulfide
+11968,5,1,6,Alkane | Alkene | Amine | Arene | Haloalkane | Ketone | Sulfide,Alkane | Arene | Ether,Alkene | Amine | Haloalkane | Ketone | Sulfide,Ether
+11979,4,2,6,Alkane | Ether | Haloalkane | Sulfide | Sulfonamide,Alkane | Amine | Arene,Ether | Haloalkane | Sulfide | Sulfonamide,Amine | Arene
+12010,1,5,6,Alcohol | Alkane | Arene | Haloalkane,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Phenol,Haloalkane,Alkene | Enol | Ester | Ether | Phenol
+12273,4,2,6,Aldehyde | Alkane | Carbamate | Ether | Nitrile | Sulfide,Alkane | Amine | Ester | Ether,Aldehyde | Carbamate | Nitrile | Sulfide,Amine | Ester
+12828,2,4,6,Alcohol | Alkane | Amide | Arene | Ether | Phenol | Sulfide,Alcohol | Alkane | Alkene | Arene | Enol | Ether | Haloalkane | Ketone | Phenol,Amide | Sulfide,Alkene | Enol | Haloalkane | Ketone
+13138,5,1,6,Alcohol | Alkane | Amide | Amine | Arene | Carbamate | Carboxylic acid | Ether | Imide | Sulfonamide,Alcohol | Alkane | Carbamate | Carboxylic acid | Ether | Sulfonate,Amide | Amine | Arene | Imide | Sulfonamide,Sulfonate
+13536,4,2,6,Alkane | Alkene | Amide | Arene | Carbamate | Enamine | Ester | Ether | Haloalkane | Sulfonamide,Alkane | Amine | Arene | Carbamate | Ester | Ether | Ketone | Sulfonamide,Alkene | Amide | Enamine | Haloalkane,Amine | Ketone
+13955,4,2,6,Acyl halide | Alkane | Carbamate | Haloalkane | Imine | Sulfide,Alkane | Ester | Ether | Sulfide,Acyl halide | Carbamate | Haloalkane | Imine,Ester | Ether
+16845,4,2,6,Aldehyde | Alkane | Amine | Arene | Ether | Haloalkane | Ketone,Aldehyde | Alkane | Alkene | Amide | Arene,Amine | Ether | Haloalkane | Ketone,Alkene | Amide
+17075,3,3,6,Alkane | Ester | Ether | Nitrile | Sulfide,Alkane | Alkene | Amide | Arene | Nitrile,Ester | Ether | Sulfide,Alkene | Amide | Arene
+17111,5,1,6,Alkane | Alkene | Amide | Amine | Enamine | Sulfide,Amine | Haloalkane,Alkane | Alkene | Amide | Enamine | Sulfide,Haloalkane
+17565,5,1,6,Alkane | Amide | Amine | Arene | Ester | Ether | Haloalkane | Sulfide,Alkane | Alkene | Amine | Haloalkane,Amide | Arene | Ester | Ether | Sulfide,Alkene
+17720,5,1,6,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Carboxylic acid | Enamine | Haloalkane | Thioamide,Alcohol | Alkane | Amide | Arene | Carboxylic acid | Sulfide,Alkene | Amine | Enamine | Haloalkane | Thioamide,Sulfide
+18126,6,0,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Haloalkane | Sulfide,Alkane | Arene | Haloalkane,Alkene | Amine | Enamine | Ester | Ether | Sulfide,
+18560,6,0,6,Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Ether | Imine | Phenol | Sulfide,Alkane | Amine | Arene | Ether,Alcohol | Alkene | Enamine | Imine | Phenol | Sulfide,
+18672,3,3,6,Alkane | Arene | Ester | Ether | Ketone | Sulfide,Alkane | Amide | Amine | Arene | Haloalkane | Sulfide,Ester | Ether | Ketone,Amide | Amine | Haloalkane
+18877,4,2,6,Alkane | Alkene | Amine | Enamine | Imine | Ketone,Alkane | Amine | Ether | Haloalkane,Alkene | Enamine | Imine | Ketone,Ether | Haloalkane
+20177,3,3,6,Alkane | Amide | Amine | Hydrazine | Ketone,Alkane | Amine | Ester | Ether | Sulfoxide,Amide | Hydrazine | Ketone,Ester | Ether | Sulfoxide
+20584,2,4,6,Alkane | Amine | Arene | Carbamate | Ether,Alcohol | Alkane | Alkene | Amide | Arene | Ether | Haloalkane,Amine | Carbamate,Alcohol | Alkene | Amide | Haloalkane
+21400,4,2,6,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enamine | Enol | Sulfonamide,Alcohol | Alkane | Amide | Arene | Haloalkane | Phenol | Sulfonamide,Alkene | Amine | Enamine | Enol,Haloalkane | Phenol
+21598,4,2,6,Alkane | Amine | Arene | Ether | Sulfide | Thioamide,Alkane | Amide | Arene | Haloalkane,Amine | Ether | Sulfide | Thioamide,Amide | Haloalkane
+22088,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Carbamate | Carboxylic acid | Enamine | Ether | Sulfide,Alcohol | Alkane | Amide | Amine | Arene | Carboxylic acid,Alkene | Carbamate | Enamine | Ether | Sulfide,Amide
+22119,3,3,6,Alkane | Amide | Arene | Sulfide | Sulfone,Alkane | Amine | Arene | Haloalkane | Sulfonamide,Amide | Sulfide | Sulfone,Amine | Haloalkane | Sulfonamide
+22136,3,3,6,Acyl halide | Alcohol | Alkane | Arene | Haloalkane | Ketone,Alcohol | Alkane | Arene | Ester | Ether | Phenol,Acyl halide | Haloalkane | Ketone,Ester | Ether | Phenol
+22509,4,2,6,Alkane | Alkyne | Amide | Arene | Imide | Sulfide,Alkane | Alkene | Arene | Haloalkane,Alkyne | Amide | Imide | Sulfide,Alkene | Haloalkane
+23583,5,1,6,Alkane | Alkene | Amide | Arene | Haloalkane | Sulfide | Thioamide | Thiol,Alkane | Arene | Phosphine | Thiol,Alkene | Amide | Haloalkane | Sulfide | Thioamide,Phosphine
+24251,3,3,6,Alkane | Carbamate | Ether | Haloalkane | Thioamide,Alkane | Amide | Ester | Ether | Imide,Carbamate | Haloalkane | Thioamide,Amide | Ester | Imide
+24656,4,2,6,Alkane | Alkene | Amine | Enamine | Ketone,Alkane | Ester | Ether,Alkene | Amine | Enamine | Ketone,Ester | Ether
+25783,5,1,6,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Imide,Alcohol | Alkane | Phenol,Alkene | Amide | Arene | Enol | Imide,Phenol
+28010,5,1,6,Aldehyde | Alkane | Arene | Carbamate | Ether | Haloalkane | Sulfide | Sulfone,Alkane | Amine | Arene | Ether,Aldehyde | Carbamate | Haloalkane | Sulfide | Sulfone,Amine
+28932,5,1,6,Alkane | Alkene | Amine | Arene | Enamine | Hydrazone | Ketone | Sulfide,Aldehyde | Alkane | Alkene | Arene,Amine | Enamine | Hydrazone | Ketone | Sulfide,Aldehyde
+30569,3,3,6,Alkane | Amide | Arene | Haloalkane | Nitrile | Sulfide,Alkane | Arene | Carbamate | Ether | Imide | Nitrile,Amide | Haloalkane | Sulfide,Carbamate | Ether | Imide
+30605,2,4,6,Alcohol | Alkane | Amide | Arene | Ether | Sulfone,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Haloalkane | Sulfonamide,Ether | Sulfone,Alkene | Amine | Haloalkane | Sulfonamide
+30643,5,1,6,Alkane | Alkene | Amide | Amine | Arene | Enamine | Hydrazone | Sulfide,Alkane | Amine | Arene | Ether,Alkene | Amide | Enamine | Hydrazone | Sulfide,Ether
+30740,3,3,6,Alkane | Arene | Haloalkane | Isothiocyanate,Alkane | Ether | Isocyanate | Sulfide,Arene | Haloalkane | Isothiocyanate,Ether | Isocyanate | Sulfide
+31063,3,3,6,Alcohol | Alkane | Amine | Haloalkane | Hydrazone,Alcohol | Alkane | Arene | Ether | Phenol,Amine | Haloalkane | Hydrazone,Arene | Ether | Phenol
+32423,2,4,6,Aldehyde | Alkane | Amine | Arene | Sulfide,Alkane | Alkene | Amide | Amine | Arene | Enamine | Haloalkane,Aldehyde | Sulfide,Alkene | Amide | Enamine | Haloalkane
+32753,2,4,6,Alkane | Arene | Ketone | Sulfonate,Alkane | Amine | Arene | Ester | Ether | Sulfonamide,Ketone | Sulfonate,Amine | Ester | Ether | Sulfonamide
+32784,4,2,6,Alcohol | Alkane | Amine | Carboxylic acid | Ether | Sulfide | Sulfonamide,Alkane | Amine | Arene | Haloalkane | Sulfide,Alcohol | Carboxylic acid | Ether | Sulfonamide,Arene | Haloalkane
+34128,6,0,6,Alkane | Alkene | Amine | Enamine | Ester | Ether | Haloalkane | Nitrile,Alkane | Nitrile,Alkene | Amine | Enamine | Ester | Ether | Haloalkane,
+34450,4,2,6,Alkane | Alkyne | Amide | Amine | Arene | Haloalkane,Alkane | Arene | Ester | Ether,Alkyne | Amide | Amine | Haloalkane,Ester | Ether
+34941,3,3,6,Alkane | Amine | Arene | Haloalkane | Sulfide,Alkane | Arene | Ester | Ether | Ketone,Amine | Haloalkane | Sulfide,Ester | Ether | Ketone
+34977,4,2,6,Alkane | Alkene | Amide | Amine | Haloalkane | Sulfide | Sulfonamide,Alkane | Amine | Ester | Ether | Sulfonamide,Alkene | Amide | Haloalkane | Sulfide,Ester | Ether
+35437,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Carboxylic acid | Haloalkane | Phenol | Sulfone,Alcohol | Alkane | Arene | Ether | Sulfone,Alkene | Amine | Carboxylic acid | Haloalkane | Phenol,Ether
+36286,1,5,6,Alkane | Alkene | Amine | Arene | Sulfide,Alkane | Alkene | Amide | Amine | Arene | Enamine | Ester | Ether | Haloalkane,Sulfide,Amide | Enamine | Ester | Ether | Haloalkane
+36385,2,4,6,Aldehyde | Arene,Alkane | Amide | Amine | Haloalkane,Aldehyde | Arene,Alkane | Amide | Amine | Haloalkane
+36980,5,1,6,Alkane | Alkene | Amide | Amine | Arene | Enamine | Sulfide,Alkane | Arene | Haloalkane,Alkene | Amide | Amine | Enamine | Sulfide,Haloalkane
+37461,3,3,6,Alkane | Alkene | Amine | Imine | Sulfide,Alkane | Amine | Ester | Ether | Haloalkane,Alkene | Imine | Sulfide,Ester | Ether | Haloalkane
+39374,4,2,6,Aldehyde | Alkane | Alkene | Amine | Arene | Enamine | Sulfide,Aldehyde | Alkane | Arene | Ether | Haloalkane,Alkene | Amine | Enamine | Sulfide,Ether | Haloalkane
+40244,6,0,6,Alkane | Amide | Amine | Arene | Carbamate | Ether | Haloalkane | Hydrazone | Imide | Nitrile,Alkane | Amide | Amine | Haloalkane,Arene | Carbamate | Ether | Hydrazone | Imide | Nitrile,
+40555,4,2,6,Aldehyde | Alkane | Alkene | Amide | Enamine | Haloalkane | Ketone,Alkane | Amide | Arene | Haloalkane | Sulfide,Aldehyde | Alkene | Enamine | Ketone,Arene | Sulfide
+40853,4,2,6,Alkene | Amide | Imide | Sulfide,Alkane | Ether,Alkene | Amide | Imide | Sulfide,Alkane | Ether
+41366,3,3,6,Alkane | Alkene | Arene | Haloalkane | Imine | Ketone,Alkane | Amine | Arene | Ester | Ether | Ketone,Alkene | Haloalkane | Imine,Amine | Ester | Ether
+41764,5,1,6,Alcohol | Alkane | Amine | Arene | Ether | Ketone | Sulfide | Thioamide,Alcohol | Alkane | Amide | Arene,Amine | Ether | Ketone | Sulfide | Thioamide,Amide
+42274,6,0,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Sulfide,Alkane | Arene,Alkene | Amine | Enamine | Ester | Ether | Sulfide,
+42557,5,1,6,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Imine | Ketone | Sulfide,Alkane | Amine | Arene | Ether | Haloalkane,Alkene | Enamine | Imine | Ketone | Sulfide,Ether
+42673,5,1,6,Alcohol | Alkane | Amide | Amine | Arene | Ester | Ether | Haloalkane | Hydrazine | Phenol,Alcohol | Alkane | Arene | Carbamate | Ether | Haloalkane,Amide | Amine | Ester | Hydrazine | Phenol,Carbamate
+43395,3,3,6,Alkane | Amide | Ester | Ether,Alkane | Amine | Arene | Ketone,Amide | Ester | Ether,Amine | Arene | Ketone
+43439,4,2,6,Alkane | Ester | Ether | Haloalkane | Sulfide | Sulfonate,Alkane | Amine | Sulfonamide | Sulfonate,Ester | Ether | Haloalkane | Sulfide,Amine | Sulfonamide
+43655,4,2,6,Alkane | Amine | Ester | Ether | Haloalkane | Thioamide,Alkane | Amide | Arene | Haloalkane,Amine | Ester | Ether | Thioamide,Amide | Arene
+43656,4,2,6,Alkane | Alkene | Amine | Enamine | Ether | Haloalkane,Alkane | Ester | Ether | Nitrile,Alkene | Amine | Enamine | Haloalkane,Ester | Nitrile
+44954,4,2,6,Alcohol | Alkane | Amine | Arene | Haloalkane | Hydrazone | Ketone,Alcohol | Alkane | Arene | Phenol | Sulfide,Amine | Haloalkane | Hydrazone | Ketone,Phenol | Sulfide
+45582,2,4,6,Alkane | Alkene | Arene | Ketone | Sulfonate,Alkane | Alkene | Amine | Arene | Ester | Ether | Sulfonamide,Ketone | Sulfonate,Amine | Ester | Ether | Sulfonamide
+46368,5,1,6,Alkane | Alkene | Arene | Carbamate | Ether | Ketone | Sulfide,Alkane | Amide | Arene,Alkene | Carbamate | Ether | Ketone | Sulfide,Amide
+46949,3,3,6,Alkane | Amine | Sulfoxide | Thioamide,Alkane | Alkene | Ether | Ketone,Amine | Sulfoxide | Thioamide,Alkene | Ether | Ketone
+47756,5,1,6,Alkane | Alkene | Alkyne | Ester | Ether | Haloalkane | Sulfide,Alkane | Alkyne | Arene,Alkene | Ester | Ether | Haloalkane | Sulfide,Arene
+48392,4,2,6,Alcohol | Alkane | Amide | Amine | Arene | Hydrazine,Alkane | Alkene | Arene | Haloalkane,Alcohol | Amide | Amine | Hydrazine,Alkene | Haloalkane
+48658,3,3,6,Alkane | Ether | Ketone | Sulfide,Alkane | Amide | Amine | Haloalkane,Ether | Ketone | Sulfide,Amide | Amine | Haloalkane
+48797,5,1,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether,Alkane | Alkene | Haloalkane,Amine | Arene | Enamine | Ester | Ether,Haloalkane
+49329,4,2,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Nitrile,Alkane | Amide | Amine | Arene | Nitrile | Sulfide,Alkene | Enamine | Ester | Ether,Amide | Sulfide
+50356,5,1,6,Alcohol | Alkene | Amide | Arene | Carboxylic acid | Haloalkane | Sulfide,Alcohol | Alkane | Arene,Alkene | Amide | Carboxylic acid | Haloalkane | Sulfide,Alkane
+50563,4,2,6,Alkane | Arene | Ester | Ether | Ketone | Sulfide,Alkane | Amide | Arene | Haloalkane,Ester | Ether | Ketone | Sulfide,Amide | Haloalkane
+50850,3,3,6,Alkane | Amide | Arene | Haloalkane | Imide,Alkane | Ester | Ether | Imide | Sulfide,Amide | Arene | Haloalkane,Ester | Ether | Sulfide
+50949,5,1,6,Alkane | Arene | Ester | Ether | Ketone | Sulfide | Sulfone,Alkane | Haloalkane | Sulfone,Arene | Ester | Ether | Ketone | Sulfide,Haloalkane
+51372,5,1,6,Acyl halide | Alkane | Arene | Ester | Ether | Haloalkane,Arene | Ketone,Acyl halide | Alkane | Ester | Ether | Haloalkane,Ketone
+51638,5,1,6,Alkane | Amine | Arene | Ester | Ether | Ketone | Sulfide | Sulfonamide,Amine | Arene | Haloalkane | Sulfonamide,Alkane | Ester | Ether | Ketone | Sulfide,Haloalkane
+51751,3,3,6,Alkane | Amine | Arene | Haloalkane | Sulfonate,Alkane | Alkene | Amine | Enamine | Sulfonamide,Arene | Haloalkane | Sulfonate,Alkene | Enamine | Sulfonamide
+51864,5,1,6,Alkane | Alkene | Amine | Enamine | Ester | Ether | Haloalkane | Imine,Alcohol | Alkane | Ester | Ether,Alkene | Amine | Enamine | Haloalkane | Imine,Alcohol
+51963,4,2,6,Alkane | Arene | Ester | Ether | Nitrile | Sulfide | Sulfonate,Alkane | Arene | Haloalkane | Sulfide | Sulfone,Ester | Ether | Nitrile | Sulfonate,Haloalkane | Sulfone
+53050,3,3,6,Alkane | Arene | Haloalkane | Ketone | Sulfone | Sulfoxide,Alkane | Amide | Arene | Ether | Sulfide | Sulfone,Haloalkane | Ketone | Sulfoxide,Amide | Ether | Sulfide
+53527,3,3,6,Alkane | Alkene | Amide | Imide | Sulfide,Alkane | Amide | Ester | Ether | Haloalkane,Alkene | Imide | Sulfide,Ester | Ether | Haloalkane
+53995,3,3,6,Alcohol | Alkane | Arene | Ester | Ether | Haloalkane | Phenol,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Haloalkane,Ester | Ether | Phenol,Alkene | Amide | Enol
+54089,5,1,6,Alkane | Alkene | Amine | Enamine | Haloalkane | Hydrazine,Arene | Haloalkane,Alkane | Alkene | Amine | Enamine | Hydrazine,Arene
+54231,5,1,6,Alkane | Alkene | Amide | Carbamate | Ether | Imide,Alkane | Sulfide,Alkene | Amide | Carbamate | Ether | Imide,Sulfide
+54879,6,0,6,Alcohol | Alkane | Amine | Arene | Ether | Haloalkane | Phenol,Amine,Alcohol | Alkane | Arene | Ether | Haloalkane | Phenol,
+55365,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Enol | Ester | Ether | Haloalkane | Sulfide,Alcohol | Alkane | Arene | Carbamate | Enol | Ether,Alkene | Amine | Ester | Haloalkane | Sulfide,Carbamate
+56192,4,2,6,Alkane | Alkene | Amine | Arene | Enamine | Ether | Ketone | Nitrile,Alkane | Amide | Amine | Arene | Haloalkane | Nitrile,Alkene | Enamine | Ether | Ketone,Amide | Haloalkane
+57987,4,2,6,Alkane | Arene | Ester | Ether | Haloalkane | Sulfone,Alkane | Amine | Arene | Sulfonamide,Ester | Ether | Haloalkane | Sulfone,Amine | Sulfonamide
+58206,5,1,6,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Haloalkane,Alcohol | Alkane | Arene | Phenol,Alkene | Enol | Ester | Ether | Haloalkane,Phenol
+58346,5,1,6,Alcohol | Alkane | Alkene | Amine | Enol | Ester | Ether | Haloalkane | Sulfonamide,Alcohol | Alkane | Ester | Ether | Phenol,Alkene | Amine | Enol | Haloalkane | Sulfonamide,Phenol
+58696,3,3,6,Alkane | Amide | Amine | Arene | Hydrazine | Nitrile,Alkane | Alkene | Arene | Carbamate | Ether | Nitrile,Amide | Amine | Hydrazine,Alkene | Carbamate | Ether
+58989,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Ketone | Phenol,Alcohol | Alkane | Amide | Arene | Phenol,Alkene | Amine | Enamine | Haloalkane | Ketone,Amide
+60070,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Enol | Ester | Ether | Haloalkane | Sulfonamide,Alcohol | Alkane | Arene | Ester | Ether | Phenol,Alkene | Amine | Enol | Haloalkane | Sulfonamide,Phenol
+60559,5,1,6,Alkane | Alkyne | Amide | Amine | Arene | Ether | Haloalkane | Hydrazone | Imine | Sulfide,Alkane | Amide | Arene | Ester | Ether | Haloalkane,Alkyne | Amine | Hydrazone | Imine | Sulfide,Ester
+60870,3,3,6,Alcohol | Alkane | Alkene | Enol | Ketone,Alcohol | Alkane | Amine | Carboxylic acid | Ether,Alkene | Enol | Ketone,Amine | Carboxylic acid | Ether
+61212,6,0,6,Acid anhydride | Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enamine | Enol | Ester | Ether | Ketone,Alcohol | Alkane | Amide | Amine | Arene | Ether,Acid anhydride | Alkene | Enamine | Enol | Ester | Ketone,
+61475,4,2,6,Alkane | Alkene | Amide | Amine | Arene | Haloalkane | Sulfide,Alkane | Amine | Arene | Carbamate | Ether,Alkene | Amide | Haloalkane | Sulfide,Carbamate | Ether
+61514,5,1,6,Alcohol | Alkane | Ester | Ether | Phenol | Sulfide,Alkane | Haloalkane,Alcohol | Ester | Ether | Phenol | Sulfide,Haloalkane
+61765,4,2,6,Alkane | Amide | Arene | Imide | Nitrile | Sulfide,Alkane | Arene | Ether | Haloalkane,Amide | Imide | Nitrile | Sulfide,Ether | Haloalkane
+63049,5,1,6,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Haloalkane | Nitrile,Alcohol | Alkane | Amide | Arene | Haloalkane,Alkene | Enol | Ester | Ether | Nitrile,Amide
+63350,4,2,6,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Ketone,Alkane | Amide | Arene | Haloalkane | Sulfone,Alkene | Amine | Enamine | Ketone,Amide | Sulfone
+65246,5,1,6,Alcohol | Alkane | Amine | Arene | Carboxylic acid | Haloalkane | Hydrazone | Phenol | Sulfide | Thioamide,Alcohol | Alkane | Amide | Arene | Carboxylic acid | Sulfide,Amine | Haloalkane | Hydrazone | Phenol | Thioamide,Amide
+65507,4,2,6,Alkane | Amine | Carbamate | Ether | Sulfonamide | Thioamide,Alkane | Amide | Ester | Ether,Amine | Carbamate | Sulfonamide | Thioamide,Amide | Ester
+65798,4,2,6,Alcohol | Alkene | Amine | Arene | Haloalkane | Nitrile | Thioamide,Alcohol | Amide | Arene | Nitrile | Phenol,Alkene | Amine | Haloalkane | Thioamide,Amide | Phenol
+66017,4,2,6,Alkane | Amine | Arene | Haloalkane | Thioamide,Alkane | Alkene | Ketone,Amine | Arene | Haloalkane | Thioamide,Alkene | Ketone
+66129,2,4,6,Alkane | Amine | Arene | Haloalkane | Ketone,Alkane | Amide | Amine | Arene | Ether | Nitrile | Sulfide,Haloalkane | Ketone,Amide | Ether | Nitrile | Sulfide
+66360,4,2,6,Alcohol | Alkane | Alkene | Amine | Arene | Enol | Haloalkane | Ketone,Alcohol | Alkane | Amine | Arene | Ether | Phenol,Alkene | Enol | Haloalkane | Ketone,Ether | Phenol
+66467,3,3,6,Alkane | Ester | Ether | Haloalkane,Alkane | Alkene | Nitrile | Sulfide,Ester | Ether | Haloalkane,Alkene | Nitrile | Sulfide
+66540,3,3,6,Alkane | Amide | Arene | Haloalkane | Imide,Alkane | Alkene | Arene | Ester | Ether,Amide | Haloalkane | Imide,Alkene | Ester | Ether
+67605,2,4,6,Alkane | Alkene | Arene | Sulfide,Alcohol | Alkane | Arene | Ether | Haloalkane | Phenol,Alkene | Sulfide,Alcohol | Ether | Haloalkane | Phenol
+67797,5,1,6,Alkane | Alkene | Amide | Arene | Haloalkane | Imide | Sulfide,Alkane | Arene | Ether,Alkene | Amide | Haloalkane | Imide | Sulfide,Ether
+68043,3,3,6,Alcohol | Alkane | Arene | Ketone | Phenol,Alcohol | Alkane | Amine | Ether | Sulfide,Arene | Ketone | Phenol,Amine | Ether | Sulfide
+69527,3,3,6,Alcohol | Alkane | Alkene | Arene | Enol | Haloalkane | Imine,Alcohol | Alkane | Amide | Arene | Ester | Ether | Haloalkane,Alkene | Enol | Imine,Amide | Ester | Ether
+70815,4,2,6,Alkane | Alkene | Amide | Arene | Enamine | Ester | Ether | Sulfide,Alkane | Amide | Arene | Carbamate | Ether | Hydrazine,Alkene | Enamine | Ester | Sulfide,Carbamate | Hydrazine
+71798,5,1,6,Alkane | Alkene | Amine | Enamine | Haloalkane | Hydrazine | Imine | Sulfide,Alkane | Amide | Amine | Sulfide,Alkene | Enamine | Haloalkane | Hydrazine | Imine,Amide
+72555,4,2,6,Alkane | Amine | Ester | Ether | Sulfide | Thioamide,Alkane | Amide | Ether | Haloalkane,Amine | Ester | Sulfide | Thioamide,Amide | Haloalkane
+72922,3,3,6,Alcohol | Alkane | Amide | Arene | Haloalkane | Phenol,Alcohol | Alkane | Arene | Carbamate | Carboxylic acid | Ether,Amide | Haloalkane | Phenol,Carbamate | Carboxylic acid | Ether
+73148,3,3,6,Alkane | Amine | Sulfoxide | Thioamide,Alkane | Alkene | Amide | Sulfide,Amine | Sulfoxide | Thioamide,Alkene | Amide | Sulfide
+73424,4,2,6,Alkane | Amine | Arene | Carbamate | Ether | Sulfoxide,Alkane | Amide | Arene | Haloalkane,Amine | Carbamate | Ether | Sulfoxide,Amide | Haloalkane
+73934,4,2,6,Alcohol | Aldehyde | Alkane | Amide | Arene | Hydrazone | Phenol | Sulfide,Alcohol | Alkane | Arene | Ester | Ether | Phenol,Aldehyde | Amide | Hydrazone | Sulfide,Ester | Ether
+74970,5,1,6,Alkane | Amide | Carbamate | Ether | Imide | Nitrile | Sulfide,Alkane | Amide | Haloalkane,Carbamate | Ether | Imide | Nitrile | Sulfide,Haloalkane
+75193,3,3,6,Alkane | Alkyne | Arene | Carbamate | Ether | Ketone,Alkane | Amide | Carbamate | Ester | Ether | Sulfide,Alkyne | Arene | Ketone,Amide | Ester | Sulfide
+75258,5,1,6,Alcohol | Alkane | Amide | Arene | Ester | Ether | Haloalkane | Phenol,Alcohol | Alkane | Amine | Arene,Amide | Ester | Ether | Haloalkane | Phenol,Amine
+75328,3,3,6,Alkane | Alkene | Amide | Amine | Arene | Sulfide,Alcohol | Alkane | Alkene | Arene | Ether | Haloalkane,Amide | Amine | Sulfide,Alcohol | Ether | Haloalkane
+75439,3,3,6,Alkane | Amine | Arene | Hydrazone | Sulfide,Alkane | Amide | Arene | Haloalkane | Imine,Amine | Hydrazone | Sulfide,Amide | Haloalkane | Imine
+75548,4,2,6,Acyl halide | Alkane | Amine | Haloalkane | Sulfide,Alkane | Amide | Thioamide,Acyl halide | Amine | Haloalkane | Sulfide,Amide | Thioamide
+75626,3,3,6,Alkane | Amide | Arene | Haloalkane | Sulfide | Sulfone,Alcohol | Alkane | Amine | Arene | Haloalkane | Sulfonamide,Amide | Sulfide | Sulfone,Alcohol | Amine | Sulfonamide
+77108,2,4,6,Alkane | Carbamate | Ether | Hydrazone,Alkane | Amide | Ester | Ether | Haloalkane | Sulfide,Carbamate | Hydrazone,Amide | Ester | Haloalkane | Sulfide
+77576,3,3,6,Alkane | Alkyne | Amide | Arene | Ether | Imine,Alkane | Alkene | Arene | Ester | Ether | Ketone,Alkyne | Amide | Imine,Alkene | Ester | Ketone
+78220,1,5,6,Alkane | Amide | Sulfonamide,Alkane | Amine | Arene | Ether | Haloalkane | Hydrazone | Sulfonamide,Amide,Amine | Arene | Ether | Haloalkane | Hydrazone
+78250,5,1,6,Alkane | Alkene | Amide | Amine | Arene | Enamine | Sulfide,Alkane | Arene | Ether,Alkene | Amide | Amine | Enamine | Sulfide,Ether
+78452,4,2,6,Alkane | Alkene | Amide | Amine | Arene | Enamine | Thioamide,Alkane | Amine | Arene | Ester | Ether,Alkene | Amide | Enamine | Thioamide,Ester | Ether
+79941,5,1,6,Alkane | Alkene | Amide | Ether | Imide | Sulfide,Alkane | Haloalkane,Alkene | Amide | Ether | Imide | Sulfide,Haloalkane
+79948,5,1,6,Alkane | Alkene | Amide | Arene | Carbamate | Ester | Ether | Imide | Sulfonate,Alkane | Arene | Ester | Ether | Sulfone,Alkene | Amide | Carbamate | Imide | Sulfonate,Sulfone
+80287,4,2,6,Alkene | Amide | Amine | Arene | Enamine | Haloalkane | Nitrile,Alkane | Amine | Arene | Nitrile | Sulfide,Alkene | Amide | Enamine | Haloalkane,Alkane | Sulfide
+81101,2,4,6,Alkane | Alkene | Amide,Alkane | Arene | Ester | Ether | Ketone,Alkene | Amide,Arene | Ester | Ether | Ketone
+81560,2,4,6,Alcohol | Alkane | Arene | Haloalkane | Sulfone,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Sulfonamide,Alcohol | Sulfone,Amine | Ester | Ether | Sulfonamide
+82835,4,2,6,Alkane | Alkene | Ester | Ether | Ketone | Sulfide,Alkane | Ether | Haloalkane | Nitrile,Alkene | Ester | Ketone | Sulfide,Haloalkane | Nitrile
+83620,2,4,6,Alkane | Amine | Hydrazone,Amide | Amine | Arene | Haloalkane | Sulfide,Alkane | Hydrazone,Amide | Arene | Haloalkane | Sulfide
+84590,3,3,6,Alkane | Alkene | Amine | Haloalkane,Alkane | Ester | Ether | Sulfone,Alkene | Amine | Haloalkane,Ester | Ether | Sulfone
+84630,5,1,6,Alkane | Alkene | Amide | Enamine | Ester | Ether | Haloalkane | Sulfide,Alcohol | Alkane | Ether | Haloalkane,Alkene | Amide | Enamine | Ester | Sulfide,Alcohol
+84714,5,1,6,Alkane | Alkene | Amine | Enamine | Haloalkane | Imine | Ketone | Sulfoxide,Alkane | Amine | Ether | Haloalkane,Alkene | Enamine | Imine | Ketone | Sulfoxide,Ether
+85236,3,3,6,Alkane | Amide | Arene | Ketone | Sulfide,Alkane | Amine | Arene | Ether | Thioamide,Amide | Ketone | Sulfide,Amine | Ether | Thioamide
+85762,6,0,6,Alkane | Alkene | Amine | Enamine | Imine | Sulfoxide | Thial,Alkane,Alkene | Amine | Enamine | Imine | Sulfoxide | Thial,
+86272,4,2,6,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Ketone | Sulfide,Alcohol | Alkane | Arene | Ester | Ether | Haloalkane | Phenol,Alkene | Enol | Ketone | Sulfide,Haloalkane | Phenol
+86312,3,3,6,Alcohol | Amine | Arene | Haloalkane | Phenol | Sulfide,Alcohol | Alkane | Arene | Carbamate | Ether | Phenol,Amine | Haloalkane | Sulfide,Alkane | Carbamate | Ether
+87593,4,2,6,Alkane | Alkene | Amine | Haloalkane | Hydrazone | Thioamide,Alkane | Alkene | Amide | Ether,Amine | Haloalkane | Hydrazone | Thioamide,Amide | Ether
+88139,5,1,6,Alkane | Arene | Carbamate | Ether | Haloalkane | Imide | Ketone,Alkane | Amide | Arene,Carbamate | Ether | Haloalkane | Imide | Ketone,Amide
+88781,5,1,6,Alcohol | Alkane | Alkene | Amide | Arene | Carboxylic acid | Enol | Ether | Haloalkane | Ketone,Alcohol | Alkane | Amide | Arene | Carboxylic acid | Phenol,Alkene | Enol | Ether | Haloalkane | Ketone,Phenol
+88841,5,1,6,Alcohol | Alkane | Amine | Ester | Ether | Sulfide | Sulfonamide,Alcohol | Alkane | Haloalkane,Amine | Ester | Ether | Sulfide | Sulfonamide,Haloalkane
+91539,5,1,6,Alkane | Alkene | Arene | Carbamate | Enamine | Ether | Haloalkane | Hydrazone,Alkane | Arene | Ester | Ether,Alkene | Carbamate | Enamine | Haloalkane | Hydrazone,Ester
+92205,4,2,6,Alcohol | Alkane | Alkene | Amine | Arene | Carboxylic acid | Enamine | Haloalkane | Imine,Alcohol | Alkane | Alkene | Arene | Carboxylic acid | Ester | Ether,Amine | Enamine | Haloalkane | Imine,Ester | Ether
+92526,6,0,6,Alkane | Alkene | Amide | Amine | Arene | Enamine | Ether | Haloalkane | Hydrazone | Sulfide,Alkane | Amide | Arene | Ether,Alkene | Amine | Enamine | Haloalkane | Hydrazone | Sulfide,
+92809,5,1,6,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enol | Ester | Ether | Haloalkane | Ketone,Alcohol | Alkane | Amine | Arene | Carbamate | Ether | Haloalkane,Alkene | Amide | Enol | Ester | Ketone,Carbamate
+92877,2,4,6,Alkane | Arene | Carbamate | Ether | Ketone,Alkane | Amide | Arene | Ester | Ether | Haloalkane | Sulfide,Carbamate | Ketone,Amide | Ester | Haloalkane | Sulfide
+93438,4,2,6,Alkane | Alkene | Amide | Arene | Haloalkane | Imide,Aldehyde | Alkane | Arene | Ether,Alkene | Amide | Haloalkane | Imide,Aldehyde | Ether
+93821,3,3,6,Alcohol | Alkane | Amine | Ester | Ether | Haloalkane | Hydrazone,Alcohol | Alkane | Arene | Ester | Ether | Ketone | Phenol,Amine | Haloalkane | Hydrazone,Arene | Ketone | Phenol
+95077,5,1,6,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enamine | Enol | Sulfide | Sulfonamide,Alcohol | Alkane | Amine | Arene | Phenol | Sulfonamide,Alkene | Amide | Enamine | Enol | Sulfide,Phenol
+95554,3,3,6,Alkane | Alkene | Imine | Ketone,Alkane | Arene | Haloalkane | Sulfide,Alkene | Imine | Ketone,Arene | Haloalkane | Sulfide
+96271,4,2,6,Alkane | Alkene | Amide | Ester | Ether | Sulfide,Alkane | Carbamate | Ether | Haloalkane,Alkene | Amide | Ester | Sulfide,Carbamate | Haloalkane
+97009,4,2,6,Alkane | Amide | Arene | Haloalkane | Imine | Ketone,Alkane | Amine | Arene | Ether,Amide | Haloalkane | Imine | Ketone,Amine | Ether
+97097,5,1,6,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Ester | Ether | Ketone | Phenol,Alcohol | Alkane | Amine | Arene | Ester | Ether,Alkene | Amide | Enol | Ketone | Phenol,Amine
+97342,4,2,6,Alkane | Amide | Amine | Hydrazine | Sulfide,Alcohol | Alkane | Phenol,Amide | Amine | Hydrazine | Sulfide,Alcohol | Phenol
+98689,4,2,6,Alkane | Alkene | Amide | Amine | Arene | Enamine | Haloalkane | Sulfide,Alkane | Amide | Arene | Carbamate | Ether | Haloalkane,Alkene | Amine | Enamine | Sulfide,Carbamate | Ether
+98911,5,1,6,Alcohol | Alkane | Alkene | Amide | Arene | Carboxylic acid | Enamine | Haloalkane | Ketone | Phenol | Sulfide,Alcohol | Alkane | Amide | Arene | Ether | Phenol | Sulfide,Alkene | Carboxylic acid | Enamine | Haloalkane | Ketone,Ether
+99771,4,2,6,Alcohol | Alkane | Alkene | Amide | Enamine | Enol | Ketone,Alcohol | Alkane | Amide | Arene | Haloalkane,Alkene | Enamine | Enol | Ketone,Arene | Haloalkane
+99866,4,2,6,Alcohol | Alkane | Carboxylic acid | Ether | Haloalkane | Sulfide,Alcohol | Alkane | Alkene | Phenol,Carboxylic acid | Ether | Haloalkane | Sulfide,Alkene | Phenol
+100029,4,2,6,Alcohol | Alkane | Amine | Arene | Carbamate | Carboxylic acid | Ether | Sulfone,Alkane | Amide | Arene | Ether | Sulfide | Sulfone,Alcohol | Amine | Carbamate | Carboxylic acid,Amide | Sulfide
+100754,4,2,6,Alkene | Arene | Ketone | Sulfonate,Alkane | Ether,Alkene | Arene | Ketone | Sulfonate,Alkane | Ether
+103136,3,3,6,Alkane | Alkene | Amine | Arene | Enamine | Hydrazine | Ketone,Alkane | Amine | Arene | Carbamate | Ester | Ether | Hydrazine,Alkene | Enamine | Ketone,Carbamate | Ester | Ether
+103238,6,0,6,Alkane | Alkene | Amide | Amine | Arene | Enamine | Ether | Ketone,Alkane | Arene,Alkene | Amide | Amine | Enamine | Ether | Ketone,
+104072,3,3,6,Alcohol | Alkane | Amide | Haloalkane | Sulfide,Alcohol | Alkane | Ester | Ether | Phenol,Amide | Haloalkane | Sulfide,Ester | Ether | Phenol
+104617,3,3,6,Alkane | Amine | Haloalkane | Nitrile | Sulfonamide,Alkane | Arene | Haloalkane | Sulfide | Sulfonate,Amine | Nitrile | Sulfonamide,Arene | Sulfide | Sulfonate
+105267,5,1,6,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enamine | Enol | Ether | Sulfonamide,Alcohol | Alkane | Amine | Arene | Phenol | Sulfonamide,Alkene | Amide | Enamine | Enol | Ether,Phenol
+105973,4,2,6,Alkane | Amine | Arene | Haloalkane | Sulfide | Thioamide,Alkane | Arene | Ester | Ether,Amine | Haloalkane | Sulfide | Thioamide,Ester | Ether
+106026,4,2,6,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Sulfide,Alkane | Amide | Ether | Haloalkane | Imide,Amine | Arene | Ester | Sulfide,Amide | Imide
+106362,4,2,6,Alkane | Alkene | Amide | Arene | Enamine | Ester | Ether | Sulfonamide,Alkane | Arene | Ester | Ether | Haloalkane | Sulfone,Alkene | Amide | Enamine | Sulfonamide,Haloalkane | Sulfone
+106660,4,2,6,Alkane | Alkene | Amine | Arene | Enamine | Sulfide | Sulfoxide,Alkane | Amine | Arene | Ether | Haloalkane,Alkene | Enamine | Sulfide | Sulfoxide,Ether | Haloalkane
+107330,4,2,6,Alkane | Amide | Amine | Arene | Hydrazine | Ketone,Alkane | Amine | Ether | Haloalkane,Amide | Arene | Hydrazine | Ketone,Ether | Haloalkane
+108211,3,3,6,Alcohol | Alkane | Alkene | Arene | Carboxylic acid | Ester | Ether | Phenol,Alcohol | Alkane | Amide | Amine | Arene | Carboxylic acid | Haloalkane | Phenol,Alkene | Ester | Ether,Amide | Amine | Haloalkane
+108704,3,3,6,Alkane | Amine | Arene | Ether | Haloalkane | Imine | Sulfide,Alkane | Alkene | Amide | Arene | Ester | Ether | Sulfide,Amine | Haloalkane | Imine,Alkene | Amide | Ester
+109658,5,1,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Thioamide,Alkane | Amide | Arene | Ether,Alkene | Amine | Enamine | Ester | Thioamide,Amide
+110168,4,2,6,Alkane | Amine | Arene | Ester | Ether | Thioamide,Alkane | Amide | Arene | Haloalkane,Amine | Ester | Ether | Thioamide,Amide | Haloalkane
+110251,3,3,6,Alkane | Alkene | Amine | Imine | Ketone,Alkane | Amide | Amine | Ester | Ether,Alkene | Imine | Ketone,Amide | Ester | Ether
+110595,2,4,6,Alcohol | Alkane | Amine | Arene | Ketone | Sulfone,Alcohol | Alkane | Amide | Amine | Arene | Ester | Ether | Haloalkane,Ketone | Sulfone,Amide | Ester | Ether | Haloalkane
+110848,6,0,6,Alcohol | Alkane | Alkene | Amine | Arene | Azo compound | Haloalkane | Ketone | Sulfide,Alcohol | Alkane | Arene,Alkene | Amine | Azo compound | Haloalkane | Ketone | Sulfide,
+111250,4,2,6,Alkane | Amide | Arene | Ester | Ether | Haloalkane | Ketone,Aldehyde | Alkane | Arene | Carbamate | Ether,Amide | Ester | Haloalkane | Ketone,Aldehyde | Carbamate
+111374,4,2,6,Alkane | Arene | Carbamate | Ether | Sulfide,Alkane | Amide | Haloalkane,Arene | Carbamate | Ether | Sulfide,Amide | Haloalkane
+112117,1,5,6,Alkane | Amine | Arene | Sulfide,Alkane | Alkene | Amide | Amine | Arene | Enamine | Haloalkane | Ketone,Sulfide,Alkene | Amide | Enamine | Haloalkane | Ketone
+112231,2,4,6,Alkane | Amine | Arene | Sulfonamide,Alkane | Alkene | Arene | Ester | Ether | Sulfone,Amine | Sulfonamide,Alkene | Ester | Ether | Sulfone
+112317,4,2,6,Alkane | Amide | Arene | Haloalkane | Imide | Ketone | Nitrile,Alkane | Ester | Ether | Haloalkane | Nitrile,Amide | Arene | Imide | Ketone,Ester | Ether
+113010,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Enol | Ester | Ether | Haloalkane,Alcohol | Alkane | Amine | Arene | Haloalkane | Phenol,Alkene | Enamine | Enol | Ester | Ether,Phenol
+114174,4,2,6,Alcohol | Alkane | Amine | Ether | Haloalkane | Phenol,Alkane | Amine | Arene | Sulfide,Alcohol | Ether | Haloalkane | Phenol,Arene | Sulfide
+115556,3,3,6,Alkane | Alkene | Amine | Enamine | Hydrazine,Alcohol | Alkane | Amine | Phenol | Sulfone,Alkene | Enamine | Hydrazine,Alcohol | Phenol | Sulfone
+116471,6,0,6,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Hydrazone | Ketone,Alkane | Arene,Amine | Ester | Ether | Haloalkane | Hydrazone | Ketone,
+119274,3,3,6,Alkane | Amide | Arene | Imide | Sulfide,Alkane | Arene | Ether | Haloalkane | Ketone,Amide | Imide | Sulfide,Ether | Haloalkane | Ketone
+119799,5,1,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Ketone | Sulfide,Alkane | Amide | Amine | Arene | Sulfide,Alkene | Enamine | Ester | Ether | Ketone,Amide
+120252,6,0,6,Alkane | Alkene | Amide | Amine | Arene | Enamine | Haloalkane | Ketone | Sulfonamide,Alkane | Amide | Arene,Alkene | Amine | Enamine | Haloalkane | Ketone | Sulfonamide,
+121501,3,3,6,Alkane | Amine | Arene | Ester | Ether | Sulfone | Thioamide,Alkane | Amide | Amine | Arene | Imide | Sulfide | Sulfone,Ester | Ether | Thioamide,Amide | Imide | Sulfide
+121699,5,1,6,Alcohol | Alkane | Alkene | Arene | Carboxylic acid | Ether,Arene | Haloalkane,Alcohol | Alkane | Alkene | Carboxylic acid | Ether,Haloalkane
+122640,6,0,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Haloalkane | Sulfonamide | Sulfonate,Alkane | Arene | Haloalkane | Sulfonate,Alkene | Amine | Enamine | Ester | Ether | Sulfonamide,
+123201,3,3,6,Alkane | Amine | Arene | Haloalkane | Sulfide,Alkane | Amide | Arene | Ester | Ether,Amine | Haloalkane | Sulfide,Amide | Ester | Ether
+124838,5,1,6,Alcohol | Alkane | Alkene | Amide | Arene | Carboxylic acid | Ester | Ether | Haloalkane | Imide,Alcohol | Alkane | Amine | Arene | Carboxylic acid | Haloalkane,Alkene | Amide | Ester | Ether | Imide,Amine
+125144,3,3,6,Alkane | Alkyne | Haloalkane | Sulfide,Alkane | Alkene | Ester | Ether,Alkyne | Haloalkane | Sulfide,Alkene | Ester | Ether
+126931,4,2,6,Alkane | Alkene | Amine | Ester | Ether | Haloalkane,Alkane | Amide | Amine | Arene,Alkene | Ester | Ether | Haloalkane,Amide | Arene
+126972,5,1,6,Alcohol | Alkane | Alkene | Amine | Arene | Carboxylic acid | Ether | Haloalkane | Sulfide,Alcohol | Alkane | Arene | Ether | Phenol,Alkene | Amine | Carboxylic acid | Haloalkane | Sulfide,Phenol
+127180,6,0,6,Alkane | Alkene | Amine | Arene | Carbamate | Enamine | Ether | Imine | Sulfide | Thioamide,Alkane | Amine | Arene | Ether,Alkene | Carbamate | Enamine | Imine | Sulfide | Thioamide,
+127497,2,4,6,Alkane | Amide | Amine | Arene,Alkane | Alkene | Arene | Ether | Haloalkane | Ketone,Amide | Amine,Alkene | Ether | Haloalkane | Ketone
+127634,2,4,6,Alkane | Amide | Haloalkane | Nitrile | Sulfide,Alkane | Alkene | Amide | Enamine | Ester | Ether | Nitrile,Haloalkane | Sulfide,Alkene | Enamine | Ester | Ether
+127836,3,3,6,Alkane | Alkene | Ester | Ether,Alkane | Amine | Nitrile | Sulfide,Alkene | Ester | Ether,Amine | Nitrile | Sulfide
+129273,3,3,6,Alkane | Amide | Ester | Ether | Sulfide,Alkane | Amine | Carbamate | Ether | Haloalkane,Amide | Ester | Sulfide,Amine | Carbamate | Haloalkane
+130558,3,3,6,Alkane | Amide | Arene | Ether | Imide,Alcohol | Alkane | Arene | Haloalkane | Phenol,Amide | Ether | Imide,Alcohol | Haloalkane | Phenol
+130666,4,2,6,Alcohol | Alkene | Arene | Carboxylic acid | Enol | Isothiocyanate | Sulfide,Alcohol | Arene | Carboxylic acid | Haloalkane | Phenol,Alkene | Enol | Isothiocyanate | Sulfide,Haloalkane | Phenol
+130707,4,2,6,Alcohol | Alkane | Amine | Arene | Ester | Ether | Haloalkane,Alkane | Alkene | Amide | Arene | Haloalkane,Alcohol | Amine | Ester | Ether,Alkene | Amide
+131318,5,1,6,Alkane | Alkene | Amine | Arene | Enamine | Ether | Imine | Ketone,Alkane | Amine | Arene | Haloalkane,Alkene | Enamine | Ether | Imine | Ketone,Haloalkane
+133437,4,2,6,Alkane | Alkene | Amide | Arene | Enamine | Imine | Nitrile | Sulfide,Alkane | Arene | Ether | Ketone | Nitrile | Sulfide,Alkene | Amide | Enamine | Imine,Ether | Ketone
+133443,4,2,6,Alcohol | Alkane | Alkene | Alkyne | Amide | Amine | Arene | Enol,Alcohol | Alkane | Alkyne | Arene | Ether | Phenol,Alkene | Amide | Amine | Enol,Ether | Phenol
+133655,3,3,6,Alcohol | Alkane | Arene | Ether | Imine | Phenol | Sulfide,Alcohol | Alkane | Alkene | Arene | Enol | Ether | Ketone,Imine | Phenol | Sulfide,Alkene | Enol | Ketone
+133950,6,0,6,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Carboxylic acid | Enamine | Haloalkane | Sulfide | Thioamide,Alcohol | Alkane | Amide | Arene | Carboxylic acid,Alkene | Amine | Enamine | Haloalkane | Sulfide | Thioamide,
+134341,4,2,6,Alkene | Amine | Enamine | Haloalkane | Imine,Alkane | Ether | Haloalkane,Alkene | Amine | Enamine | Imine,Alkane | Ether
+135133,4,2,6,Alkane | Alkene | Arene | Ester | Ether | Ketone,Alkane | Amide | Arene | Haloalkane,Alkene | Ester | Ether | Ketone,Amide | Haloalkane
+136105,3,3,6,Alcohol | Alkane | Amide | Arene | Phenol | Sulfonamide,Alcohol | Alkane | Ester | Ether | Haloalkane | Phenol,Amide | Arene | Sulfonamide,Ester | Ether | Haloalkane
+136391,3,3,6,Acyl halide | Alkane | Amide | Arene | Haloalkane,Alkane | Alkene | Arene | Ester | Ether,Acyl halide | Amide | Haloalkane,Alkene | Ester | Ether
+136477,3,3,6,Alcohol | Alkane | Alkene | Alkyne | Amide | Amine | Arene | Phenol,Alcohol | Alkane | Amine | Arene | Ester | Ether | Haloalkane | Phenol,Alkene | Alkyne | Amide,Ester | Ether | Haloalkane
+137639,4,2,6,Alcohol | Alkane | Amide | Arene | Ether | Phenol,Alkane | Amine | Arene | Nitrile,Alcohol | Amide | Ether | Phenol,Amine | Nitrile
+138762,5,1,6,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Sulfide,Alcohol | Alkane | Arene | Haloalkane,Alkene | Enol | Ester | Ether | Sulfide,Haloalkane
+139250,2,4,6,Alkane | Amine | Arene | Sulfonamide,Alkane | Arene | Ester | Ether | Haloalkane | Sulfide,Amine | Sulfonamide,Ester | Ether | Haloalkane | Sulfide
+141049,4,2,6,Alcohol | Alkene | Arene | Haloalkane | Imine | Ketone,Alcohol | Alkane | Arene | Ether,Alkene | Haloalkane | Imine | Ketone,Alkane | Ether
+141560,2,4,6,Alkane | Arene | Ester | Ether,Alkane | Amide | Amine | Arene | Haloalkane | Sulfide,Ester | Ether,Amide | Amine | Haloalkane | Sulfide
+142064,3,3,6,Alkane | Alkene | Amide | Enamine | Ester | Ether,Aldehyde | Alkane | Alkene | Amine | Carbamate | Ether,Amide | Enamine | Ester,Aldehyde | Amine | Carbamate
+142103,6,0,6,Alcohol | Alkane | Amide | Amine | Arene | Ether | Haloalkane | Hydrazine | Hydrazone | Phenol | Sulfide,Alcohol | Alkane | Amide | Arene | Haloalkane,Amine | Ether | Hydrazine | Hydrazone | Phenol | Sulfide,
+142917,4,2,6,Aldehyde | Alkane | Amine | Ester | Ether | Hydrazone,Alkane | Amide | Amine | Sulfide,Aldehyde | Ester | Ether | Hydrazone,Amide | Sulfide
+143209,3,3,6,Alcohol | Alkane | Alkene | Enol | Ether | Ketone,Alcohol | Alkane | Amine | Ester | Ether | Sulfide,Alkene | Enol | Ketone,Amine | Ester | Sulfide
+143277,6,0,6,Alcohol | Alkane | Alkene | Arene | Enol | Ester | Ether | Sulfide,Alcohol | Alkane,Alkene | Arene | Enol | Ester | Ether | Sulfide,
+144726,4,2,6,Alkane | Amine | Arene | Ester | Ether | Sulfone,Alkane | Amide | Arene | Haloalkane,Amine | Ester | Ether | Sulfone,Amide | Haloalkane
+145119,4,2,6,Alcohol | Alkane | Alkene | Amine | Enamine | Ketone | Nitrile,Alcohol | Alkane | Amine | Arene | Ether,Alkene | Enamine | Ketone | Nitrile,Arene | Ether
+145702,4,2,6,Alkane | Alkene | Amine | Arene | Enamine | Ketone | Sulfone,Alkane | Amide | Arene | Haloalkane | Sulfone,Alkene | Amine | Enamine | Ketone,Amide | Haloalkane
+146578,2,4,6,Alkane | Amine | Arene | Thioamide,Alkane | Amide | Arene | Carbamate | Ether | Haloalkane,Amine | Thioamide,Amide | Carbamate | Ether | Haloalkane
+146970,5,1,6,Alkane | Alkene | Alkyne | Amide | Amine | Arene | Enamine | Imide,Alkane | Amine | Arene | Haloalkane,Alkene | Alkyne | Amide | Enamine | Imide,Haloalkane
+147170,4,2,6,Aldehyde | Alkane | Amide | Arene | Haloalkane | Sulfide,Alkane | Amine | Arene | Ether,Aldehyde | Amide | Haloalkane | Sulfide,Amine | Ether
+147184,2,4,6,Amide | Arene | Haloalkane | Imine,Alkane | Alkene | Arene | Ester | Ether | Haloalkane,Amide | Imine,Alkane | Alkene | Ester | Ether
+147310,4,2,6,Alkane | Alkene | Amide | Enamine | Sulfide,Alkane | Arene | Haloalkane,Alkene | Amide | Enamine | Sulfide,Arene | Haloalkane
+148650,4,2,6,Alkane | Amine | Ester | Ether | Sulfide,Alkane | Amide | Haloalkane,Amine | Ester | Ether | Sulfide,Amide | Haloalkane
+148683,2,4,6,Alcohol | Alkene | Enol,Alcohol | Alkane | Arene | Haloalkane | Phenol,Alkene | Enol,Alkane | Arene | Haloalkane | Phenol
+148805,5,1,6,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Enamine | Ester | Ether,Alcohol | Alkane | Amide | Amine | Sulfide,Alkene | Arene | Enamine | Ester | Ether,Sulfide
+149321,5,1,6,Aldehyde | Alkane | Alkene | Amide | Amine | Arene | Enamine | Haloalkane,Alkane | Amide | Amine | Ether,Aldehyde | Alkene | Arene | Enamine | Haloalkane,Ether
+149857,3,3,6,Alkane | Ester | Ether | Haloalkane | Ketone,Alkane | Alkene | Amide | Carbamate | Ether,Ester | Haloalkane | Ketone,Alkene | Amide | Carbamate
+149872,5,1,6,Alkane | Alkene | Amide | Arene | Enamine | Haloalkane | Imide | Nitrile,Aldehyde | Alkane | Arene | Haloalkane,Alkene | Amide | Enamine | Imide | Nitrile,Aldehyde
+149920,5,1,6,Alcohol | Alkane | Alkene | Amide | Carbamate | Carboxylic acid | Enamine | Ether | Sulfide,Alcohol | Alkane | Carboxylic acid | Haloalkane | Sulfide,Alkene | Amide | Carbamate | Enamine | Ether,Haloalkane
+151344,4,2,6,Alcohol | Alkane | Alkene | Amide | Ether | Haloalkane | Sulfide,Alcohol | Alkane | Ether | Ketone | Phenol,Alkene | Amide | Haloalkane | Sulfide,Ketone | Phenol
+151746,4,2,6,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Ketone,Alkane | Amide | Amine | Arene | Ether,Alkene | Enamine | Haloalkane | Ketone,Amide | Ether
+153036,6,0,6,Acid anhydride | Alcohol | Alkane | Alkene | Amine | Arene | Enamine | Enol | Ester | Ether | Ketone,Alkane | Alkene | Arene | Ether | Ketone,Acid anhydride | Alcohol | Amine | Enamine | Enol | Ester,
+153087,3,3,6,Alkane | Amine | Haloalkane | Ketone | Nitrile,Alkane | Arene | Ester | Ether | Haloalkane,Amine | Ketone | Nitrile,Arene | Ester | Ether
+153123,4,2,6,Alcohol | Alkane | Alkene | Amine | Arene | Carboxylic acid | Ester | Ether,Alcohol | Alkane | Amide | Amine | Carboxylic acid | Ketone,Alkene | Arene | Ester | Ether,Amide | Ketone
+153587,3,3,6,Alkane | Alkene | Amide | Amine | Arene | Imide,Alkane | Amine | Arene | Ester | Ether | Haloalkane,Alkene | Amide | Imide,Ester | Ether | Haloalkane
+155782,5,1,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Ketone,Alkane | Amine | Arene | Haloalkane,Alkene | Enamine | Ester | Ether | Ketone,Haloalkane
+157010,3,3,6,Alcohol | Alkane | Alkene | Amine | Arene | Carboxylic acid | Hydrazine,Alcohol | Alkane | Amine | Arene | Haloalkane | Sulfide | Thioamide,Alkene | Carboxylic acid | Hydrazine,Haloalkane | Sulfide | Thioamide
+157044,6,0,6,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Haloalkane | Ketone,Alkane | Arene | Haloalkane,Alkene | Amine | Enamine | Ester | Ether | Ketone,
+157157,3,3,6,Alcohol | Alkane | Amine | Arene | Carboxylic acid | Hydrazone | Sulfonamide,Alcohol | Alkane | Arene | Carboxylic acid | Ester | Ether | Sulfone,Amine | Hydrazone | Sulfonamide,Ester | Ether | Sulfone
+157779,2,4,6,Alkane | Arene | Ketone | Sulfide,Alkane | Amide | Arene | Carbamate | Ether | Imide,Ketone | Sulfide,Amide | Carbamate | Ether | Imide
+158247,5,1,6,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Hydrazone | Nitrile | Sulfide,Alkane | Arene | Ether | Ketone | Nitrile,Amine | Ester | Haloalkane | Hydrazone | Sulfide,Ketone
+158589,3,3,6,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Ketone,Alcohol | Alkane | Amide | Arene | Ether | Haloalkane | Phenol,Alkene | Enol | Ketone,Ether | Haloalkane | Phenol
+167,3,2,5,Alkane | Amine | Arene | Ketone | Nitrile | Sulfide,Alkane | Arene | Ether | Haloalkane | Nitrile,Amine | Ketone | Sulfide,Ether | Haloalkane
+239,2,3,5,Alkane | Ester | Ether,Alkane | Haloalkane | Nitrile | Sulfide,Ester | Ether,Haloalkane | Nitrile | Sulfide
+585,3,2,5,Alkane | Amide | Amine | Arene | Haloalkane,Alcohol | Alkane | Amide | Carboxylic acid,Amine | Arene | Haloalkane,Alcohol | Carboxylic acid
+878,4,1,5,Alkane | Alkene | Amide | Arene | Enamine | Ester | Ether | Haloalkane,Alkane | Arene | Carbamate | Ester | Ether,Alkene | Amide | Enamine | Haloalkane,Carbamate
+903,2,3,5,Alkane | Arene | Ether | Haloalkane,Alkane | Alkene | Amine | Arene | Sulfonamide,Ether | Haloalkane,Alkene | Amine | Sulfonamide
+978,2,3,5,Alkane | Amide | Arene | Ketone | Sulfonamide,Alkane | Amine | Arene | Ester | Ether | Ketone,Amide | Sulfonamide,Amine | Ester | Ether
+1088,2,3,5,Alkane | Alkene | Amine | Enamine | Haloalkane,Alcohol | Alkane | Alkene | Amine | Arene | Phenol,Enamine | Haloalkane,Alcohol | Arene | Phenol
+1144,3,2,5,Alkane | Alkene | Arene | Enamine | Haloalkane | Ketone | Nitrile,Alkane | Amine | Arene | Ether | Haloalkane | Nitrile,Alkene | Enamine | Ketone,Amine | Ether
+1478,5,0,5,Alkane | Amide | Arene | Carbamate | Ether | Haloalkane | Imide | Sulfide,Alkane | Arene | Ether,Amide | Carbamate | Haloalkane | Imide | Sulfide,
+1536,4,1,5,Alkane | Arene | Ester | Ether | Sulfide,Alkane | Haloalkane,Arene | Ester | Ether | Sulfide,Haloalkane
+2159,3,2,5,Alkane | Arene | Haloalkane | Ketone,Alkane | Amide | Ether,Arene | Haloalkane | Ketone,Amide | Ether
+2262,4,1,5,Alcohol | Alkane | Amine | Arene | Carbamate | Ether | Sulfide,Alcohol | Alkane | Amide | Arene,Amine | Carbamate | Ether | Sulfide,Amide
+2338,4,1,5,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Ketone,Alkane | Arene | Haloalkane | Sulfide,Amine | Ester | Ether | Ketone,Sulfide
+2400,2,3,5,Alkane | Arene | Ester | Ether | Sulfonamide,Alkane | Amide | Amine | Arene | Haloalkane | Sulfonamide,Ester | Ether,Amide | Amine | Haloalkane
+2608,4,1,5,Aldehyde | Alkane | Amide | Arene | Carbamate | Ether | Haloalkane | Imide,Alkane | Amide | Arene | Ether | Sulfide,Aldehyde | Carbamate | Haloalkane | Imide,Sulfide
+2647,3,2,5,Aldehyde | Alkane | Amine | Arene | Sulfide,Alkane | Arene | Ether | Haloalkane,Aldehyde | Amine | Sulfide,Ether | Haloalkane
+2694,3,2,5,Aldehyde | Alkane | Amide | Arene | Carbamate | Ether | Haloalkane | Sulfonamide,Alkane | Amide | Arene | Carbamate | Ester | Ether | Sulfide,Aldehyde | Haloalkane | Sulfonamide,Ester | Sulfide
+2982,4,1,5,Alkane | Alkene | Amide | Amine | Carbamate | Ether | Sulfide,Alkane | Amine | Arene | Ether,Alkene | Amide | Carbamate | Sulfide,Arene
+3229,4,1,5,Alcohol | Alkane | Alkene | Amide | Enamine | Enol | Ketone,Alcohol | Alkane | Ketone | Phenol,Alkene | Amide | Enamine | Enol,Phenol
+3240,4,1,5,Alkane | Amide | Amine | Arene | Nitrile | Sulfide,Alkane | Arene | Haloalkane,Amide | Amine | Nitrile | Sulfide,Haloalkane
+3242,3,2,5,Alcohol | Amine | Arene | Ketone | Phenol | Sulfide | Sulfonamide,Alcohol | Alkene | Amide | Amine | Arene | Phenol,Ketone | Sulfide | Sulfonamide,Alkene | Amide
+3339,3,2,5,Alkane | Alkene | Amide | Amine | Arene | Enamine | Ketone,Alkane | Amide | Amine | Arene | Ester | Ether,Alkene | Enamine | Ketone,Ester | Ether
+3654,4,1,5,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Ketone,Alkane | Amide | Arene | Haloalkane,Amine | Ester | Ether | Ketone,Amide
+3903,3,2,5,Alcohol | Alkane | Alkene | Ether | Phenol,Alcohol | Alkene | Haloalkane | Sulfide,Alkane | Ether | Phenol,Haloalkane | Sulfide
+3985,3,2,5,Alkane | Amine | Arene | Haloalkane | Thioamide,Alkane | Amide | Arene | Ether,Amine | Haloalkane | Thioamide,Amide | Ether
+4220,4,1,5,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Haloalkane | Ketone,Alkane | Amide | Amine | Arene | Ester | Ether,Alkene | Enamine | Haloalkane | Ketone,Amide
+4255,3,2,5,Alkane | Carbamate | Ether | Haloalkane,Alkane | Amide | Amine,Carbamate | Ether | Haloalkane,Amide | Amine
+4334,3,2,5,Alkane | Alkene | Amine | Enamine | Ester | Ether,Alkane | Arene | Ester | Ether | Ketone,Alkene | Amine | Enamine,Arene | Ketone
+4467,5,0,5,Alcohol | Alkane | Alkene | Amide | Arene | Carbamate | Carboxylic acid | Ether | Imide,Alcohol | Alkane | Arene | Carboxylic acid,Alkene | Amide | Carbamate | Ether | Imide,
+4497,4,1,5,Alkane | Arene | Ester | Ether | Haloalkane | Ketone,Alkane | Arene | Sulfide,Ester | Ether | Haloalkane | Ketone,Sulfide
+4554,5,0,5,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether | Ketone | Sulfide,Alkane | Arene | Ester | Ether,Alkene | Amine | Enamine | Ketone | Sulfide,
+4725,4,1,5,Acyl halide | Alkane | Alkene | Amine | Arene | Enamine | Haloalkane,Alkane | Arene | Haloalkane | Sulfide,Acyl halide | Alkene | Amine | Enamine,Sulfide
+4765,4,1,5,Alkane | Alkene | Amide | Amine | Enamine | Ketone,Alkane | Amine | Sulfone,Alkene | Amide | Enamine | Ketone,Sulfone
+4887,4,1,5,Alkane | Alkene | Amine | Arene | Carbamate | Enamine | Ether | Ketone,Alkane | Amine | Arene | Ester | Ether,Alkene | Carbamate | Enamine | Ketone,Ester
+4907,0,5,5,Alcohol | Haloalkane,Alcohol | Alkane | Arene | Ester | Ether | Haloalkane | Phenol,,Alkane | Arene | Ester | Ether | Phenol
+4924,4,1,5,Alkane | Alkene | Amine | Arene | Enamine | Ester | Ether,Alkane | Amide | Amine | Arene,Alkene | Enamine | Ester | Ether,Amide
+4940,4,1,5,Alkane | Amide | Carbamate | Ether | Haloalkane,Alkane | Ketone,Amide | Carbamate | Ether | Haloalkane,Ketone
+4994,5,0,5,Alkane | Alkene | Amide | Arene | Carbamate | Ether | Haloalkane | Imide | Ketone,Alkane | Amide | Arene | Imide,Alkene | Carbamate | Ether | Haloalkane | Ketone,
+5014,4,1,5,Alkane | Alkene | Amide | Amine | Enamine | Ether | Haloalkane,Alkane | Amide | Amine | Sulfide,Alkene | Enamine | Ether | Haloalkane,Sulfide
+5026,5,0,5,Aldehyde | Alkane | Alkene | Amide | Amine | Arene | Enamine | Haloalkane | Nitrile,Alkane | Arene | Haloalkane | Nitrile,Aldehyde | Alkene | Amide | Amine | Enamine,
+5181,3,2,5,Alkane | Amide | Amine | Arene | Hydrazine | Sulfide,Alkane | Amine | Arene | Carbamate | Ether,Amide | Hydrazine | Sulfide,Carbamate | Ether
+5290,3,2,5,Alkane | Amide | Arene | Haloalkane | Hydrazone | Sulfide,Alkane | Arene | Ester | Ether | Haloalkane,Amide | Hydrazone | Sulfide,Ester | Ether
+5477,2,3,5,Alkane | Arene | Ether,Alcohol | Arene | Haloalkane | Phenol,Alkane | Ether,Alcohol | Haloalkane | Phenol
+5587,1,4,5,Alcohol | Arene | Carboxylic acid | Haloalkane,Alcohol | Alkane | Amine | Arene | Carboxylic acid | Ether | Sulfonamide,Haloalkane,Alkane | Amine | Ether | Sulfonamide
+5647,5,0,5,Alkane | Alkene | Amide | Enamine | Ester | Ether | Imide,Alkane | Ether,Alkene | Amide | Enamine | Ester | Imide,
+5789,3,2,5,Alkane | Amine | Arene | Ester | Ether | Haloalkane,Alkane | Amide | Amine | Arene | Ketone,Ester | Ether | Haloalkane,Amide | Ketone
+6331,4,1,5,Alkane | Amide | Amine | Arene | Carbamate | Ether | Hydrazine | Imide,Alkane | Amine | Arene | Ether | Haloalkane,Amide | Carbamate | Hydrazine | Imide,Haloalkane
+6425,4,1,5,Alkane | Alkyne | Amine | Arene | Carbamate | Ether | Haloalkane | Hydrazine,Alkane | Alkyne | Amide | Arene | Haloalkane,Amine | Carbamate | Ether | Hydrazine,Amide
+6594,3,2,5,Alcohol | Alkane | Carboxylic acid | Sulfide,Alkane | Ether | Ketone,Alcohol | Carboxylic acid | Sulfide,Ether | Ketone
+7096,4,1,5,Alkane | Alkene | Amine | Arene | Carbamate | Enamine | Ether | Ketone | Sulfide,Alkane | Alkene | Amide | Arene | Carbamate | Ether,Amine | Enamine | Ketone | Sulfide,Amide
+7142,3,2,5,Alkane | Alkene | Amine | Carbamate | Ether | Haloalkane | Sulfonamide,Alkane | Amide | Amine | Ether | Haloalkane | Sulfone,Alkene | Carbamate | Sulfonamide,Amide | Sulfone
+7281,2,3,5,Alkane | Alkene | Amide | Amine | Arene,Alcohol | Alkane | Amide | Arene | Ether | Phenol,Alkene | Amine,Alcohol | Ether | Phenol
+7474,3,2,5,Alkane | Amide | Haloalkane | Hydrazone,Alkane | Ester | Ether,Amide | Haloalkane | Hydrazone,Ester | Ether
+7531,1,4,5,Alkane | Nitrile,Alkane | Amide | Arene | Ether | Haloalkane,Nitrile,Amide | Arene | Ether | Haloalkane
+7928,4,1,5,Alkane | Amide | Arene | Ester | Ether | Imide | Sulfide,Alkane | Arene | Carbamate | Ether,Amide | Ester | Imide | Sulfide,Carbamate
+7978,4,1,5,Alcohol | Alkane | Alkene | Amine | Arene | Haloalkane | Hydrazine | Phenol | Sulfide,Alcohol | Alkane | Amine | Arene | Ether | Haloalkane,Alkene | Hydrazine | Phenol | Sulfide,Ether
+8207,5,0,5,Alkane | Alkene | Amine | Enamine | Haloalkane | Ketone,Alkane,Alkene | Amine | Enamine | Haloalkane | Ketone,
+8371,3,2,5,Alkane | Arene | Ester | Ether | Ketone,Alkane | Amine | Arene | Haloalkane,Ester | Ether | Ketone,Amine | Haloalkane
+8609,5,0,5,Alkane | Arene | Ester | Ether | Haloalkane | Sulfoxide | Thial,Alkane | Arene,Ester | Ether | Haloalkane | Sulfoxide | Thial,
+8637,4,1,5,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Sulfide,Amide | Amine | Arene | Haloalkane,Alkane | Ester | Ether | Sulfide,Amide
+8703,5,0,5,Alkane | Alkene | Amine | Arene | Enamine | Ether | Haloalkane | Ketone,Alkane | Amine | Arene,Alkene | Enamine | Ether | Haloalkane | Ketone,
+8802,4,1,5,Alkane | Alkene | Arene | Carbamate | Ether | Haloalkane | Imine | Sulfide,Alkane | Amide | Arene | Haloalkane | Sulfide,Alkene | Carbamate | Ether | Imine,Amide
+9139,4,1,5,Alkane | Alkene | Arene | Ester | Ether,Arene | Haloalkane,Alkane | Alkene | Ester | Ether,Haloalkane
+9207,3,2,5,Alcohol | Alkane | Amine | Arene | Sulfide | Sulfonamide,Alcohol | Alkane | Arene | Haloalkane | Sulfone,Amine | Sulfide | Sulfonamide,Haloalkane | Sulfone
+9259,2,3,5,Alkane | Arene | Ester | Ether | Sulfonate,Alkane | Amine | Arene | Haloalkane | Sulfide | Sulfonate,Ester | Ether,Amine | Haloalkane | Sulfide
+9312,4,1,5,Alkane | Alkene | Amide | Amine | Arene | Ether | Imide,Alkane | Amine | Arene | Haloalkane,Alkene | Amide | Ether | Imide,Haloalkane
+9343,2,3,5,Alkane | Amide | Amine | Arene,Alkane | Arene | Carbamate | Ether | Haloalkane,Amide | Amine,Carbamate | Ether | Haloalkane
+9464,4,1,5,Alkane | Amine | Arene | Ester | Ether | Haloalkane | Thioamide,Alkane | Amide | Arene | Haloalkane,Amine | Ester | Ether | Thioamide,Amide
+9975,3,2,5,Alkane | Alkene | Amide | Arene | Ketone,Alkane | Arene | Ester | Ether,Alkene | Amide | Ketone,Ester | Ether
+10079,2,3,5,Alkane | Amide | Haloalkane | Ketone,Alkane | Amide | Arene | Ether | Sulfide,Haloalkane | Ketone,Arene | Ether | Sulfide
+10134,4,1,5,Alkane | Alkene | Amide | Arene | Enamine | Ester | Ether | Haloalkane | Ketone,Alkane | Alkene | Amide | Amine | Arene | Haloalkane,Enamine | Ester | Ether | Ketone,Amine
+10175,3,2,5,Alkane | Amine | Arene | Haloalkane | Hydrazone | Sulfide,Alkane | Arene | Ester | Ether | Haloalkane,Amine | Hydrazone | Sulfide,Ester | Ether
+10320,4,1,5,Alcohol | Alkane | Amide | Amine | Arene | Ether | Haloalkane | Phenol,Alcohol | Alkane | Amide | Arene | Carboxylic acid,Amine | Ether | Haloalkane | Phenol,Carboxylic acid
+10339,2,3,5,Alkane | Amide | Arene | Ether | Ketone,Alcohol | Alkane | Amide | Arene | Haloalkane | Phenol,Ether | Ketone,Alcohol | Haloalkane | Phenol
+10408,4,1,5,Alkane | Alkene | Amine | Arene | Enamine | Ether | Ketone | Thioamide,Alkane | Amine | Arene | Haloalkane | Thioamide,Alkene | Enamine | Ether | Ketone,Haloalkane
+10415,4,1,5,Alcohol | Alkane | Alkene | Arene | Ether | Haloalkane | Ketone | Phenol,Alcohol | Alkane | Amide | Arene | Haloalkane,Alkene | Ether | Ketone | Phenol,Amide
+10609,2,3,5,Alcohol | Alkane | Arene | Carbamate | Ether | Phenol,Alcohol | Alkane | Amine | Arene | Ester | Ether | Haloalkane,Carbamate | Phenol,Amine | Ester | Haloalkane
+11036,3,2,5,Alcohol | Amine | Arene | Phenol | Sulfide | Sulfonamide,Alkane | Amine | Arene | Nitrile | Sulfonamide,Alcohol | Phenol | Sulfide,Alkane | Nitrile
+11042,3,2,5,Alkane | Amine | Carbamate | Ether | Hydrazine,Alkane | Amide | Amine | Haloalkane,Carbamate | Ether | Hydrazine,Amide | Haloalkane
+11070,4,1,5,Alkane | Alkene | Amine | Arene | Enamine | Ether | Haloalkane | Ketone,Alkane | Amide | Arene | Ether | Haloalkane,Alkene | Amine | Enamine | Ketone,Amide
+11712,1,4,5,Alcohol | Alkane | Alkene | Amide | Arene | Carboxylic acid | Haloalkane,Alcohol | Alkane | Alkene | Amide | Amine | Arene | Carboxylic acid | Enamine | Ether | Sulfonamide,Haloalkane,Amine | Enamine | Ether | Sulfonamide
+11921,5,0,5,Alkane | Alkene | Amide | Arene | Ester | Ether | Haloalkane | Sulfide,Alkane | Amide | Arene,Alkene | Ester | Ether | Haloalkane | Sulfide,
+11986,3,2,5,Alkane | Alkene | Amine | Enamine | Ester | Ether | Haloalkane,Alkane | Alkene | Arene | Ester | Ether | Sulfide,Amine | Enamine | Haloalkane,Arene | Sulfide
+12129,4,1,5,Alkene | Amide | Amine | Arene | Haloalkane | Imide | Sulfide,Alkane | Amine | Arene | Haloalkane,Alkene | Amide | Imide | Sulfide,Alkane
+12247,4,1,5,Alkane | Alkene | Amide | Carbamate | Enamine | Ester | Ether | Sulfide,Alkane | Amide | Amine | Ether | Sulfide,Alkene | Carbamate | Enamine | Ester,Amine
+12322,1,4,5,Alkane | Amine | Arene | Sulfone,Alkane | Alkene | Amide | Amine | Arene | Haloalkane | Sulfonamide,Sulfone,Alkene | Amide | Haloalkane | Sulfonamide
+12432,4,1,5,Alcohol | Alkane | Amine | Arene | Ester | Ether | Haloalkane | Phenol | Sulfone,Alcohol | Alkane | Amine | Arene | Phenol | Sulfonamide,Ester | Ether | Haloalkane | Sulfone,Sulfonamide
+12682,4,1,5,Alkane | Amine | Arene | Ester | Ether | Sulfonamide,Alkane | Amine | Haloalkane,Arene | Ester | Ether | Sulfonamide,Haloalkane
+12808,4,1,5,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Sulfide,Alkane | Arene | Ether | Haloalkane,Alkene | Amine | Enamine | Sulfide,Ether
+12989,2,3,5,Alcohol | Alkane | Amide | Amine | Arene | Phenol,Alcohol | Alkane | Amine | Arene | Haloalkane | Sulfide | Sulfonamide,Amide | Phenol,Haloalkane | Sulfide | Sulfonamide
+13146,3,2,5,Alkane | Amine | Arene | Haloalkane | Thioamide,Alkane | Amide | Arene | Ether,Amine | Haloalkane | Thioamide,Amide | Ether
+13156,3,2,5,Alkane | Amine | Arene | Ether | Ketone | Nitrile | Sulfide,Alkane | Amide | Arene | Ether | Haloalkane | Sulfide,Amine | Ketone | Nitrile,Amide | Haloalkane
+13168,4,1,5,Alkane | Alkene | Amide | Carbamate | Enamine | Ester | Ether,Alkane | Carbamate | Ether | Sulfide,Alkene | Amide | Enamine | Ester,Sulfide
+13231,2,3,5,Alkane | Alkene | Arene | Ester | Ether | Haloalkane,Alkane | Alkene | Amine | Arene | Enamine | Haloalkane | Ketone,Ester | Ether,Amine | Enamine | Ketone
+13237,4,1,5,Alcohol | Alkane | Alkene | Amide | Arene | Hydrazone | Phenol,Alcohol | Alkane | Arene | Ether,Alkene | Amide | Hydrazone | Phenol,Ether
+13496,3,2,5,Alkane | Alkene | Amine | Arene | Enamine | Ether | Ketone,Alkane | Amine | Arene | Ester | Ether | Haloalkane,Alkene | Enamine | Ketone,Ester | Haloalkane
+13552,3,2,5,Alcohol | Alkane | Amide | Arene | Haloalkane | Phenol,Alkane | Amine | Arene | Ether | Haloalkane,Alcohol | Amide | Phenol,Amine | Ether
+14215,3,2,5,Alkane | Arene | Carbamate | Ether | Ketone | Sulfide | Sulfonamide,Alcohol | Alkane | Amine | Arene | Ether | Sulfonamide,Carbamate | Ketone | Sulfide,Alcohol | Amine
+14247,3,2,5,Alkane | Amine | Arene | Carbamate | Ether | Hydrazone,Alkane | Amide | Arene | Ether | Haloalkane,Amine | Carbamate | Hydrazone,Amide | Haloalkane
+14574,4,1,5,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Ether | Haloalkane | Ketone,Alcohol | Alkane | Arene | Ether | Haloalkane | Phenol,Alkene | Amide | Enol | Ketone,Phenol
+14613,2,3,5,Alkane | Amine | Arene | Ester | Ether | Haloalkane,Alkane | Amide | Amine | Arene | Haloalkane | Imide | Sulfonamide,Ester | Ether,Amide | Imide | Sulfonamide
+14859,4,1,5,Alcohol | Alkane | Alkene | Arene | Enol | Haloalkane | Ketone | Nitrile,Alcohol | Alkane | Arene | Ether | Haloalkane,Alkene | Enol | Ketone | Nitrile,Ether
+15256,3,2,5,Amine | Arene | Ester | Ether,Amide | Arene | Sulfide,Amine | Ester | Ether,Amide | Sulfide
+15319,2,3,5,Alcohol | Alkane | Amide | Arene | Haloalkane | Ketone,Alcohol | Alkane | Amide | Ester | Ether | Haloalkane | Sulfide,Arene | Ketone,Ester | Ether | Sulfide
+15472,3,2,5,Alkane | Amine | Arene | Nitrile | Sulfide | Sulfonate,Alkane | Arene | Ester | Ether | Sulfonate,Amine | Nitrile | Sulfide,Ester | Ether
+15528,3,2,5,Alkane | Arene | Carbamate | Ether | Haloalkane | Sulfoxide,Alkane | Amine | Arene | Haloalkane | Sulfide,Carbamate | Ether | Sulfoxide,Amine | Sulfide
+15587,2,3,5,Alkene | Amide | Arene,Alcohol | Alkane | Arene | Haloalkane,Alkene | Amide,Alcohol | Alkane | Haloalkane
+15853,3,2,5,Alcohol | Alkane | Alkene | Amide | Arene | Enol | Haloalkane,Alcohol | Alkane | Arene | Ester | Ether | Haloalkane,Alkene | Amide | Enol,Ester | Ether
+15856,3,2,5,Alcohol | Alkane | Amine | Carboxylic acid | Ether | Sulfonamide,Alcohol | Alkane | Arene | Carboxylic acid | Haloalkane,Amine | Ether | Sulfonamide,Arene | Haloalkane
+15911,4,1,5,Alkane | Alkene | Amine | Arene | Ester | Ether | Haloalkane | Hydrazone,Alkane | Amine | Arene | Ether | Thioamide,Alkene | Ester | Haloalkane | Hydrazone,Thioamide
+15973,4,1,5,Alkane | Alkene | Arene | Ester | Ether | Haloalkane,Alkane | Arene | Sulfide,Alkene | Ester | Ether | Haloalkane,Sulfide
+15974,3,2,5,Alkane | Amide | Arene | Haloalkane | Nitrile,Alkane | Alkene | Ether | Haloalkane,Amide | Arene | Nitrile,Alkene | Ether
+16126,4,1,5,Alkane | Amine | Ketone | Sulfide | Thioamide,Alkane | Amide,Amine | Ketone | Sulfide | Thioamide,Amide
+16293,4,1,5,Alkane | Alkene | Amide | Arene | Hydrazone | Sulfide | Thioamide,Alkane | Amide | Arene | Imide,Alkene | Hydrazone | Sulfide | Thioamide,Imide
+16446,5,0,5,Aldehyde | Alkane | Alkyne | Amine | Arene | Ether | Haloalkane,Alkane | Ether,Aldehyde | Alkyne | Amine | Arene | Haloalkane,
+16553,4,1,5,Alkane | Alkene | Arene | Ester | Ether | Ketone,Alkene | Arene | Haloalkane,Alkane | Ester | Ether | Ketone,Haloalkane
+16854,4,1,5,Alkane | Amide | Amine | Arene | Ester | Ether | Haloalkane | Sulfide | Sulfonamide,Alkane | Amide | Arene | Carbamate | Ether | Sulfonamide,Amine | Ester | Haloalkane | Sulfide,Carbamate
