@@ -27,7 +27,7 @@ mkdir -p logs benchmark/preprocessing_training/dim_600
 
 requeue_before_timeout() {
     echo "Approaching the 24-hour limit; requeueing ${SLURM_JOB_ID}."
-    scontrol requeue "${SLURM_JOB_ID}"
+    scontrol requeue "${SLURM_ARRAY_JOB_ID}_${SLURM_ARRAY_TASK_ID}"
     exit 0
 }
 trap requeue_before_timeout USR1
@@ -140,7 +140,7 @@ if [[ -n "${CNN_MIN_GPU_FREE_GIB:-}" ]]; then
         # Keep the unsuitable slot occupied briefly, allowing another pending
         # task to acquire a different GPU rather than immediately reclaiming it.
         sleep 90
-        scontrol requeue "$SLURM_JOB_ID"
+        scontrol requeue "${SLURM_ARRAY_JOB_ID}_${SLURM_ARRAY_TASK_ID}"
         exit 0
     fi
 fi
